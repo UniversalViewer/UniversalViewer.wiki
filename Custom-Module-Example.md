@@ -1,6 +1,6 @@
 In this tutorial you will create a custom center panel module for the core player that displays a single link to the selected asset's dzi (deep zoom image) file.
 
-First, clone the [Wellcome Player repository](https://github.com/wellcomelibrary/player) (module-example branch) somewhere on your file system.
+First, clone the [Wellcome Player repository](https://github.com/wellcomelibrary/player/tree/module-example) (module-example branch) somewhere on your file system.
 
 Open a terminal on the cloned directory and run `npm install` to install all requisite node modules.
 
