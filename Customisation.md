@@ -2,7 +2,7 @@ The Wellcome Player is written in [TypeScript](http://www.typescriptlang.org/), 
 
 ###Core
 
-The Wellcome Player project [repository](https://github.com/wellcomelibrary/player) can be cloned and used with a deep zoom image pyramid created using [Deep Zoom Composer](http://www.microsoft.com/en-gb/download/details.aspx?id=24819) See the Deep Zoom Composer Example page for a walk-through of how this can be done.
+The Wellcome Player project [repository](https://github.com/wellcomelibrary/player) can be cloned and used with a deep zoom image pyramid created using [Deep Zoom Composer](http://www.microsoft.com/en-gb/download/details.aspx?id=24819) See the [Deep Zoom Composer Example](https://github.com/wellcomelibrary/player/wiki/Deep-Zoom-Composer-Example) for a walk-through.
 
 The set of core extensions and modules can be extended to provide extra functionality. This is exactly how the Wellcome Player itself is implemented. You can see the custom Wellcome extensions and modules listed [here](https://github.com/wellcomelibrary).
 
