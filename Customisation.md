@@ -22,6 +22,6 @@ Modules are collections of functionality for a specific UI region within the pla
 
 If we examine the [coreplayer-seadragoncenterpanel-module](https://github.com/wellcomelibrary/player/tree/master/src/modules/coreplayer-seadragoncenterpanel-module) we can see that it defines a number of events, ui elements and methods to provide a seadragon zooming experience for a given asset.
 
-If we examine the [coreplayer-seadragon-extension](https://github.com/wellcomelibrary/player/blob/master/src/extensions/coreplayer-seadragon-extension/extension.ts) we can see where this module is being instantiated in the createModules method, along with other modules that define the player's core functionality.
+If we examine the [coreplayer-seadragon-extension](https://github.com/wellcomelibrary/player/blob/master/src/extensions/coreplayer-seadragon-extension/extension.ts) we can see where this module is being instantiated in the `createModules` method, along with other modules that define the player's core functionality.
 
 A new center panel module could be written instead that simply shows a link to the asset instead of loading it into an Open Seadragon viewer. (todo)
