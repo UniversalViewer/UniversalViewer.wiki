@@ -10,7 +10,7 @@ The set of core extensions and modules can be extended to provide extra function
 
 When loading a [data package](http://wellcomelibrary.org/package/b18035978), the player inspects the `assetType` property of the `assetSequences` node in order to ascertain which extension to create. In the case of the [Biocrats](http://wellcomelibrary.org/osplayer/b18035978) this will be `seadragon/dzi`.
 
-An extension is a specific implementation of the player to deal with a particular file type. For the Biocrats the player is configured to use the [wellcomeplayer-seadragon-extension](https://github.com/wellcomelibrary/wellcomeplayer-seadragon-extension). This is configured in [app.ts](https://github.com/wellcomelibrary/player/blob/master/src/app.ts) along with which provider, config file and css file to use.
+An extension is an implementation of the player to deal with a particular file type. For the Biocrats the player is configured to use the [wellcomeplayer-seadragon-extension](https://github.com/wellcomelibrary/wellcomeplayer-seadragon-extension). This is configured in [app.ts](https://github.com/wellcomelibrary/player/blob/master/src/app.ts) along with which provider, config file and css file to use.
 
 ###Providers
 
