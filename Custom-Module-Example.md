@@ -1,0 +1,1 @@
+create a center panel module for the core player that displays a link to the dzi file.
