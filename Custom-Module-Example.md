@@ -18,7 +18,7 @@ We can see in the `create()` method that the static `extension.Extension.OPEN_DZ
 
 In `css/styles.less` you can see that the anchor tag's `margin-left` is being set to `20px`. Less files can be created for each individual module and are combined at compile time into a single .css file for the extension. In `src/extensions/coreplayer-seadragon-extension/css/styles.less` you can see where the module's .less file is being imported: `@import 'example-filelinkcenterpanel-module/css/styles.less';`. 
 
-In [`src/extensions/coreplayer-seadragon-extension/extension.ts`](https://github.com/wellcomelibrary/player/blob/master/src/extensions/coreplayer-seadragon-extension/extension.ts) we can see the the module is being imported here: `import center = require("../../modules/example-filelinkcenterpanel-module/fileLinkCenterPanel");`, and is being instantiated in the `createModules()` method: `this.centerPanel = new center.FileLinkCenterPanel(shell.Shell.$centerPanel);`.
+In `src/extensions/coreplayer-seadragon-extension/extension.ts` we can see the the module is being imported here: `import center = require("../../modules/example-filelinkcenterpanel-module/fileLinkCenterPanel");`, and is being instantiated in the `createModules()` method: `this.centerPanel = new center.FileLinkCenterPanel(shell.Shell.$centerPanel);`.
 
 Open the terminal on the repository root directory and run `grunt`. This will compile your new module.
 
