@@ -1,10 +1,4 @@
-When clicking on the Wellcome Player's embed button in the footer you will see a dialogue similar to those provided by video sharing sites that allows you to copy and paste some code to embed the player in your own site:
-
-`
-&lt;div class="wellcomePlayer" data-uri="http://wellcomelibrary.org/package/b18035978" data-assetsequenceindex="0" data-assetindex="0" data-zoom="-0.9352,0,2.8705,1.4563" style="width:560px; height:420px; background-color: #000"&gt;&lt;/div&gt;
-
-&lt;script type="text/javascript" id="embedWellcomePlayer" src="http://wellcomelibrary.org/spas/player/build/wellcomeplayer/js/embed.js"&gt;&lt;/script&gt;&lt;script type="text/javascript"&gt;/* wordpress fix */&lt;/script&gt;
-`
+When clicking on the Wellcome Player's embed button in the footer you will see a dialogue similar to those provided by video sharing sites that allows you to copy and paste some code to embed the player in your own site.
 
 This consists of a div with data attributes:
 
