@@ -12,7 +12,7 @@ Back in `fileLinkCenterPanel.ts`, we can see that a JQuery property `$link` is c
 
 Back in `fileLinkCenterPanel.ts`, we can see that the first line of the `create()` method `this.setConfig('fileLinkCenterPanel');` is setting up a reference to this named module in `extension.config`. We can use `this.content` to access these named properties.
 
-The contents of $title are being set by calling `this.extension.provider.getTitle()`. The extension's provider can be accessed from within a module via `this.provider` which is set up in `baseView` in the same manner as `this.content`.
+The contents of `$title` are being set by calling `this.extension.provider.getTitle()`. The extension's provider can be accessed from within a module via `this.provider` which is set up in `baseView` in the same manner as `this.content`.
 
 We can see in the `create()` method that the static `extension.Extension.OPEN_DZI` event is being subscribed to, which when triggered takes the `uri` parameter and sets `$link`'s `href` attribute to it.
 
