@@ -10,7 +10,7 @@ Let's examine [`fileLinkCenterPanel.ts`](https://github.com/wellcomelibrary/exam
 
 Back in `fileLinkCenterPanel.ts`, we can see that a JQuery property `$link` is created and appended to `$content`. The link text is being set using `this.content.fileLink`. This is calling the `content` property of the `baseView` class, which sets up a reference to the [`extension.config`](https://github.com/wellcomelibrary/player/blob/module-example/src/extensions/coreplayer-seadragon-extension/extension.config) file that has been configured for this extension. In `src/extensions/coreplayer-seadragon-extension/extension.config`, add a new section to `modules` named `fileLinkCenterPanel`. Give it a `content` node as per the other modules and a property named `fileLink` with a value of "Click Here!".
 
-Back in `fileLinkCenterPanel.ts`, we can see that the first line of the `create()` method `this.setConfig('fileLinkCenterPanel');` is setting up a reference to this named module in `extension.config`. We can now use `this.content` to access these named properties.
+Back in `fileLinkCenterPanel.ts`, we can see that the first line of the `create()` method `this.setConfig('fileLinkCenterPanel');` is setting up a reference to this named module in `extension.config`. We can use `this.content` to access these named properties.
 
 The contents of $title are being set by calling `this.extension.provider.getTitle()`. The extension's provider can be accessed from within a module via `this.provider` which is set up in `baseView` in the same manner as `this.content`.
 
