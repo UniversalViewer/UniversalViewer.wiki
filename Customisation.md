@@ -1,5 +1,3 @@
-The Wellcome Player is written in [TypeScript](http://www.typescriptlang.org/), which has enabled a highly modularised approach to development using object-oriented concepts otherwise restricted to languages like C# or Java.
-
 ###Core
 
 The Wellcome Player project [repository](https://github.com/wellcomelibrary/player) can be cloned and used with a deep zoom image pyramid created using [Deep Zoom Composer](http://www.microsoft.com/en-gb/download/details.aspx?id=24819). See [Deep Zoom Composer Example](https://github.com/wellcomelibrary/player/wiki/Deep-Zoom-Composer-Example) for a walk-through.
@@ -10,11 +8,11 @@ The set of core extensions and modules can be extended to provide extra function
 
 When loading a [data package](http://wellcomelibrary.org/package/b18035978), the player inspects the `assetType` property of the `assetSequences` node in order to ascertain which extension to create. In the case of the [Biocrats](http://wellcomelibrary.org/osplayer/b18035978) this will be `seadragon/dzi`.
 
-An extension is an implementation of the player to deal with a particular file type. For the Biocrats the player is configured to use the [wellcomeplayer-seadragon-extension](https://github.com/wellcomelibrary/wellcomeplayer-seadragon-extension). This is configured in [app.ts](https://github.com/wellcomelibrary/player/blob/master/src/app.ts) along with which provider, config file and css file to use.
+An extension is an implementation of the player to handle a particular file type. For the Biocrats the player is configured to use the [wellcomeplayer-seadragon-extension](https://github.com/wellcomelibrary/wellcomeplayer-seadragon-extension). This is configured in [app.ts](https://github.com/wellcomelibrary/player/blob/master/src/app.ts) along with which provider, config and css files to use.
 
 ###Providers
 
-The [Provider Model](http://en.wikipedia.org/wiki/Provider_model) is a pattern designed to keep data access within an abstracted layer that can easily be swapped out. The core player seadragon extension [provider](https://github.com/wellcomelibrary/player/blob/master/src/extensions/coreplayer-seadragon-extension/provider.ts) for example has a getDziUri method for retrieving the path to the asset's deep zoom pyramid. In this case, the data package itself contains the entire file uri, but providers could be written to create it on request where this data was not available directly.
+The [Provider Model](http://en.wikipedia.org/wiki/Provider_model) is a pattern designed to keep data access within an abstracted layer that can easily be swapped out. The core player seadragon extension [provider](https://github.com/wellcomelibrary/player/blob/master/src/extensions/coreplayer-seadragon-extension/provider.ts) for example has a getDziUri method for retrieving the path to an asset's deep zoom pyramid. In this case, the data package itself contains the entire file uri, but providers could be written to create it on request where this data was not available directly.
 
 ###Modules
 
