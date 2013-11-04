@@ -14,7 +14,7 @@ Back in `fileLinkCenterPanel.ts`, you can see that the first line of the `create
 
 The contents of `$title` are being set by calling `this.extension.provider.getTitle()`. The extension's provider can be accessed from within a module via `this.provider` which is set up in `baseView` in the same manner as `this.content`.
 
-You can see in the `create()` method that the static `extension.Extension.OPEN_DZI` event is being subscribed to, which when triggered takes the `uri` parameter and sets `$link`'s `href` attribute to it.
+You can see in the `create()` method that the static `extension.Extension.OPEN_MEDIA` event is being subscribed to, which when triggered takes the `uri` parameter and sets `$link`'s `href` attribute to it.
 
 In `css/styles.less` you can see that the anchor tag's `margin-left` is being set to `20px`. Less files can be created for each individual module and are combined at compile time into a single .css file for the extension. In `src/extensions/coreplayer-seadragon-extension/css/styles.less` you can see where the module's .less file is being imported: `@import 'example-filelinkcenterpanel-module/css/styles.less';`. 
 
