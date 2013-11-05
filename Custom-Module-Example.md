@@ -10,7 +10,7 @@ Open a terminal on the cloned directory and run:
 
 to install all requisite node modules.
 
-Open the terminal on the `src/modules` directory and clone [example-filelinkcenterpanel-module](https://github.com/wellcomelibrary/example-filelinkcenterpanel-module) into it.
+Open the terminal on the 'src/modules' directory and clone [example-filelinkcenterpanel-module](https://github.com/wellcomelibrary/example-filelinkcenterpanel-module) into it.
 
 ###Structure
 
