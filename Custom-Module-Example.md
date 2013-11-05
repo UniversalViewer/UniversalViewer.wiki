@@ -18,7 +18,7 @@ Let's examine [fileLinkCenterPanel.ts](https://github.com/wellcomelibrary/exampl
 
     import baseCenter = require("../coreplayer-shared-module/centerPanel"); 
 
-imports the base [`centerPanel`](https://github.com/wellcomelibrary/player/blob/master/src/modules/coreplayer-shared-module/centerPanel.ts) class in [`coreplayer-shared-module`](https://github.com/wellcomelibrary/player/tree/module-example/src/modules/coreplayer-shared-module). This file sets up `$title` and `$content` elements to place the asset title and contents in. The `resize()` method (triggered by the [`baseView`](https://github.com/wellcomelibrary/player/blob/master/src/modules/coreplayer-shared-module/baseView.ts) class which this extends) takes care of scaling the `$title` and `$content` elements to fill the available vertical and horizontal space.
+imports the base [centerPanel](https://github.com/wellcomelibrary/player/blob/master/src/modules/coreplayer-shared-module/centerPanel.ts) class in [`coreplayer-shared-module`](https://github.com/wellcomelibrary/player/tree/module-example/src/modules/coreplayer-shared-module). This file sets up `$title` and `$content` elements to place the asset title and contents in. The `resize()` method (triggered by the [`baseView`](https://github.com/wellcomelibrary/player/blob/master/src/modules/coreplayer-shared-module/baseView.ts) class which this extends) takes care of scaling the `$title` and `$content` elements to fill the available vertical and horizontal space.
 
 ###Content
 
