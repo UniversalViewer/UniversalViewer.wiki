@@ -14,7 +14,7 @@ Open the terminal on the `src/modules` directory and clone [example-filelinkcent
 
 ###Structure
 
-Let's examine [`fileLinkCenterPanel.ts`](https://github.com/wellcomelibrary/example-filelinkcenterpanel-module/blob/master/fileLinkCenterPanel.ts). You can see that a number of modules are imported, 
+Let's examine [fileLinkCenterPanel.ts](https://github.com/wellcomelibrary/example-filelinkcenterpanel-module/blob/master/fileLinkCenterPanel.ts). You can see that a number of modules are imported, 
 
     import baseCenter = require("../coreplayer-shared-module/centerPanel"); 
 
