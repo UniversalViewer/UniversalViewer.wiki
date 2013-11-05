@@ -22,7 +22,7 @@ imports the base [centerPanel](https://github.com/wellcomelibrary/player/blob/ma
 
 ###Content
 
-Back in [fileLinkCenterPanel.ts](https://github.com/wellcomelibrary/example-filelinkcenterpanel-module/blob/master/fileLinkCenterPanel.ts), you can see that a JQuery property `$link` is created and appended to `$content`. The link text is being set using `this.content.fileLink`. This is calling the 'content' property of the 'baseView' class, which sets up a reference to the extension.config(https://github.com/wellcomelibrary/player/blob/module-example/src/extensions/coreplayer-seadragon-extension/extension.config) file that has been configured for this extension. In 
+Back in [fileLinkCenterPanel.ts](https://github.com/wellcomelibrary/example-filelinkcenterpanel-module/blob/master/fileLinkCenterPanel.ts), you can see that a JQuery property `$link` is created and appended to `$content`. The link text is being set using `this.content.fileLink`. This is calling the 'content' property of the 'baseView' class, which sets up a reference to the [extension.config](https://github.com/wellcomelibrary/player/blob/module-example/src/extensions/coreplayer-seadragon-extension/extension.config) file that has been configured for this extension. In 
 
     src/extensions/coreplayer-seadragon-extension/extension.config 
 
