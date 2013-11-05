@@ -6,7 +6,7 @@ First, clone the [Wellcome Player repository](https://github.com/wellcomelibrary
 
 Open a terminal on the cloned directory and run:
 
-  npm install
+    npm install
 
 to install all requisite node modules.
 
