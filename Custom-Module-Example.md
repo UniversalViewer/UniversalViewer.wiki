@@ -22,13 +22,13 @@ imports the base [centerPanel](https://github.com/wellcomelibrary/player/blob/ma
 
 ###Content
 
-Back in [fileLinkCenterPanel.ts](https://github.com/wellcomelibrary/example-filelinkcenterpanel-module/blob/master/fileLinkCenterPanel.ts), you can see that a JQuery property `$link` is created and appended to `$content`. The link text is being set using `this.content.fileLink`. This is calling the `content` property of the `baseView` class, which sets up a reference to the [`extension.config`](https://github.com/wellcomelibrary/player/blob/module-example/src/extensions/coreplayer-seadragon-extension/extension.config) file that has been configured for this extension. In 
+Back in [fileLinkCenterPanel.ts](https://github.com/wellcomelibrary/example-filelinkcenterpanel-module/blob/master/fileLinkCenterPanel.ts), you can see that a JQuery property `$link` is created and appended to `$content`. The link text is being set using `this.content.fileLink`. This is calling the 'content' property of the 'baseView' class, which sets up a reference to the extension.config(https://github.com/wellcomelibrary/player/blob/module-example/src/extensions/coreplayer-seadragon-extension/extension.config) file that has been configured for this extension. In 
 
     src/extensions/coreplayer-seadragon-extension/extension.config 
 
-you can see a section in `modules` named `fileLinkCenterPanel`. This has a `content` node as per the other modules and a property named `fileLink` with a value of "Click Here!".
+you can see a section in 'modules' named 'fileLinkCenterPanel'. This has a 'content' node as per the other modules and a property named 'fileLink' with a value of "Click Here!".
 
-Back in [fileLinkCenterPanel.ts](https://github.com/wellcomelibrary/example-filelinkcenterpanel-module/blob/master/fileLinkCenterPanel.ts), you can see that the first line of the `create()` method `this.setConfig('fileLinkCenterPanel');` is setting up a reference to this named module in `extension.config`. You can use `this.content` to access these named properties.
+Back in [fileLinkCenterPanel.ts](https://github.com/wellcomelibrary/example-filelinkcenterpanel-module/blob/master/fileLinkCenterPanel.ts), you can see that the first line of the `create()` method `this.setConfig('fileLinkCenterPanel');` is setting up a reference to this named module in extension.config. You can use `this.content` to access these named properties.
 
 ###Provider
 
@@ -40,11 +40,11 @@ The extension's provider can be accessed from within a module via `this.provider
 
 ###Events
 
-You can see in the `create()` method that the static `extension.Extension.OPEN_MEDIA` event is being subscribed to, which when triggered takes the `uri` parameter and sets `$link`'s `href` attribute to it.
+You can see in the `create()` method that the static `extension.Extension.OPEN_MEDIA` event is being subscribed to, which when triggered takes the `uri` parameter and sets `$link`'s 'href' attribute to it.
 
 ###Styles
 
-In `css/styles.less` you can see that the anchor tag's `margin-left` is being set to `20px`. Less files can be created for each individual module and are combined at compile time into a single .css file for the extension. In 
+In 'css/styles.less' you can see that the anchor tag's `margin-left` is being set to '20px'. Less files can be created for each individual module and are combined at compile time into a single .css file for the extension. In 
 
     src/extensions/coreplayer-seadragon-extension/css/styles.less
 
