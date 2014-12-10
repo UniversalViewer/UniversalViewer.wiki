@@ -54,6 +54,7 @@ The previous/next and settings buttons are now less prominent. Let's alter the s
 Now copy `settings.png` to `src/themes/coreplayer-default-theme/img/` and refresh the browser.
 
 Any image for any module can be overridden using this method. The images contained in `coreplayer-pagingheaderpanel-module/img` are just defaults. If we wanted to override `coreplayer-pagingheaderpanel-module/img/first.png` we could save a new `first.png` to `src/themes/coreplayer-default-theme/img/` and in `src/themes/coreplayer-default-theme/header-panel.less` we could set:
+
     .headerPanel{
         .first{
             background: url('@{img-path}first.png') no-repeat;
