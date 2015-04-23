@@ -1,1 +1,1 @@
-See [player.digirati.co.uk/digitising.html](http://player.digirati.co.uk/digitising.html) for a walkthrough of how to digitise a book for the Player.
+See [player.digirati.co.uk/digitising.html](http://player.digirati.co.uk/digitising.html) for a walkthrough of how to digitise a book for the UV.
