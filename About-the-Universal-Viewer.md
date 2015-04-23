@@ -42,9 +42,8 @@ This project added many new features, including:
 * An automated test suite
 * Right-to-left and top-to-bottom manifests support
 
-[Example](http://bltesters.azurewebsites.net)
-
 After successful delivery, we were engaged by the National Library of Wales to include to following features:
 
-* Internationisation using transifex.com
+* Internationisation using http://transifex.com
 * A language toggle button
+
