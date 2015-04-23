@@ -1,10 +1,8 @@
-#Brief history of UV
-
-Started in 2013 as the Wellcome Player:
+The UV started life in 2013 as the Wellcome Player:
 
 https://github.com/wellcomelibrary/player
 
-Designed to make Wellcome Library content accessible to the public. Uses our own package format that also supports other media types including audio, video and pdf.
+The Wellcome Player was designed to make Wellcome Library content accessible to the public. It uses a custom package format that also supports other media types including audio, video and pdf.
 
 Wunder der Vererbung (book)
 http://wellcomelibrary.org/player/b18035723
