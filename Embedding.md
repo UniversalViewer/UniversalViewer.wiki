@@ -1,12 +1,16 @@
-When clicking on the Wellcome Player's embed button in the footer you will see a dialogue similar to those provided by video sharing sites that allows you to copy and paste some code to embed the player in your own site.
+When clicking on the UV's embed button in the footer you will see a dialogue similar to those provided by video sharing sites that allows you to copy and paste some code to embed the player in your own site.
+
+    <div class="uv" data-locale="en-GB:English (GB)" data-config="" data-uri="http://wellcomelibrary.org/iiif/b18035978/manifest" data-sequenceindex="0" data-canvasindex="18" data-zoom="1.1058,0.4018,0.3927,0.3154" data-rotation="0" style="width:560px; height:420px; background-color: #000"></div>
 
 This consists of a div with data attributes:
 
-* data-uri: The path to the data package you wish to display
-* data-assetsequenceindex: For packages with more than one asset sequence e.g.
-http://wellcomelibrary.org/osplayer/b18031511
-this specifies which asset sequence (in this example which volume of the book) to load.
-* data-assetindex: The initial asset index to load (page index in the previous example).
-* data-zoom: An attribute specific to image asset sequences viewed with the [Seadragon Extension](https://github.com/wellcomelibrary/wellcomeplayer-seadragon-extension) which specifies an initial zoom level.
+* data-locale: The default language. This can be a comma separate list of (supported) locales in order of precedence. Currently the NLW branch of the UV contains the cy-GB (Welsh) internationalisation json file.
+* data-config: An optional path to a config json file to override the default configuration.
+* data-uri: The path to the IIIF manifest.
+* data-sequenceindex: The initial sequence within the manifest to display.
+* data-canvasindex: The initial canvas to display.
+* data-zoom: An attribute specific to the OpenSeadragon extension that specifies the initial zoom level.
 
-Plus a script to load [embed.js](https://github.com/wellcomelibrary/player/blob/master/src/js/embed.js) which handles creating an iframe housing the [player page](https://github.com/wellcomelibrary/player/blob/master/src/app.html) within the containing div.
+Plus an embed.js script tag which handles creating the iframe to bootstrap the UV within the containing div.
+
+IIIF Presentation API docs: http://iiif.io/api/presentation/2.0/
