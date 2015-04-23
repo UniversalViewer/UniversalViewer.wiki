@@ -1,0 +1,50 @@
+The UV started life in 2013 as the [Wellcome Player](https://github.com/wellcomelibrary/player).
+
+The Wellcome Player was designed to make [Wellcome Library](http://wellcomelibrary.org) content accessible to the public. It uses a [custom package format](http://player.digirati.co.uk/data-model.html) that also supports other media types including audio, video and pdf.
+
+* __Wunder der Vererbung__ (book)
+
+    http://wellcomelibrary.org/player/b18035723
+
+* __Camberwell 1944__ (crowdsourced transcriptions)
+
+    http://wellcomelibrary.org/moh/report/b18219354
+
+    This was mostly OCRed, with the tabular data being cleaned up manually. 250,000 tables were converted to HTML by a company in India.
+
+* __Lymphokines__ (video with PDF transcript)
+
+    http://wellcomelibrary.org/player/b16781405
+
+* __Florence Nightingale__ (audio)
+
+    http://wellcomelibrary.org/player/b17307922
+
+* __Establishing Incentives__ (PDF)
+
+    http://wellcomelibrary.org/player/b20928129
+
+* __The chemist and druggist__ (journal)
+
+    http://wellcomelibrary.org/player/b19974760
+
+The Wellcome Player was generously [open sourced](http://blog.wellcomelibrary.org/2014/02/open-sourcing-the-library/) on Github. 
+
+In 2014 we were asked by the British Library to produce a proof of concept with the Wellcome Player consuming IIIF manifests.
+
+Shortly afterwards we were engaged to produce the "Universal Viewer", an app designed to replace the existing viewers on their site, with an initial focus on books and manuscripts.
+
+    bltesters.azurewebsites.net
+
+This project added many new features, including:
+
+* "two-up" mode
+* The settings dialogue
+* The "full expand" thumbs menu
+* An automated test suite
+* Right-to-left and top-to-bottom manifests support
+
+After successful delivery, we were engaged by the National Library of Wales to include to following features:
+
+* Internationisation using transifex.com
+* A language toggle button
