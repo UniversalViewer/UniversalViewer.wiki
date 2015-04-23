@@ -34,8 +34,6 @@ In 2014 we were asked by the British Library to produce a proof of concept with 
 
 Shortly afterwards we were engaged to produce the "Universal Viewer", an app designed to replace the existing viewers on their site, with an initial focus on books and manuscripts.
 
-    http://bltesters.azurewebsites.net
-
 This project added many new features, including:
 
 * "two-up" mode
@@ -43,6 +41,8 @@ This project added many new features, including:
 * The "full expand" thumbs menu
 * An automated test suite
 * Right-to-left and top-to-bottom manifests support
+
+[Example](http://bltesters.azurewebsites.net)
 
 After successful delivery, we were engaged by the National Library of Wales to include to following features:
 
