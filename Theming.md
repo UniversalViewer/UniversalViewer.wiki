@@ -4,7 +4,7 @@ This guide will show you how to set up and run the Universal Viewer on your comp
 
 Follow the 'First Time Setup' instructions in the Universal Viewer's readme:
 
-https://github.com/britishlibrary/UniversalViewer
+https://github.com/UniversalViewer/universalviewer
 
 Now, inside the UniversalViewer directory, run:
 
