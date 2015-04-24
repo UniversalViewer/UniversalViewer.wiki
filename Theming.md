@@ -18,11 +18,11 @@ This will do a debug build of the viewer and open a browser window at this addre
 
 You will notice at the top of the viewer there is a light grey bar with navigation controls. We will create our own theme that sets the background colour to a darker shade.
 
-If you examine the `UniversalViewer/src/themes/coreplayer-default-theme` directory, you can see that this is a git submodule (https://github.com/britishlibrary/UniversalViewerDefaultTheme). In your terminal, navigate into this directory `cd src/themes/coreplayer-default-theme` and checkout a new branch called "tutorial":
+If you examine the `UniversalViewer/src/themes/uv-default-theme` directory, you can see that this is a git submodule (https://github.com/britishlibrary/UniversalViewerDefaultTheme). In your terminal, navigate into this directory `cd src/themes/uv-default-theme` and checkout a new branch called "tutorial":
 
 `git checkout -b tutorial`
 
-Now open `src/themes/coreplayer-default-theme/theme.less`
+Now open `src/themes/uv-default-theme/theme.less`
 
 Change
 
@@ -51,9 +51,9 @@ and when finished compiling, refresh `http://localhost:8001/examples/` to see th
 
 The previous/next and settings buttons are now less prominent. Let's alter the settings button, In Photoshop, create a new 30x30px image. Draw 3 horizontal lines in a light shade of grey and save to web as a png with transparent background. Name it `settings.png`.
 
-Now copy `settings.png` to `src/themes/coreplayer-default-theme/img/` and refresh the browser.
+Now copy `settings.png` to `src/themes/uv-default-theme/img/` and refresh the browser.
 
-Any image for any module can be overridden using this method. The images contained in `coreplayer-pagingheaderpanel-module/img` are just defaults. If we wanted to override `coreplayer-pagingheaderpanel-module/img/first.png` we could save a new `first.png` to `src/themes/coreplayer-default-theme/img/` and in `src/themes/coreplayer-default-theme/header-panel.less` we could set:
+Any image for any module can be overridden using this method. The images contained in `uv-pagingheaderpanel-module/img` are just defaults. If we wanted to override `uv-pagingheaderpanel-module/img/first.png` we could save a new `first.png` to `src/themes/uv-default-theme/img/` and in `src/themes/uv-default-theme/header-panel.less` we could set:
 
     .headerPanel{
         .first{
@@ -61,7 +61,7 @@ Any image for any module can be overridden using this method. The images contain
         }
     }
 
-the `@img-path` variable is scoped to the main theme (see theme.less) so the image path resolves to `src/themes/coreplayer-default-theme/img/first.png`.
+the `@img-path` variable is scoped to the main theme (see theme.less) so the image path resolves to `src/themes/uv-default-theme/img/first.png`.
 
 
 
