@@ -4,12 +4,12 @@ When clicking on the UV's embed button in the footer you will see a dialogue sim
 
 This consists of a div with data attributes:
 
-* data-locale: The default language. This can be a comma separate list of (supported) locales in order of precedence. Currently the NLW branch of the UV contains the cy-GB (Welsh) internationalisation json file.
-* data-config: An optional path to a config json file to override the default configuration.
-* data-uri: The path to the IIIF manifest.
-* data-sequenceindex: The initial sequence within the manifest to display.
-* data-canvasindex: The initial canvas to display.
-* data-zoom: An attribute specific to the OpenSeadragon extension that specifies the initial zoom level.
+* __data-locale__: The default language. This can be a comma separate list of (supported) locales in order of precedence. Currently the NLW branch of the UV contains the cy-GB (Welsh) internationalisation json file.
+* __data-config__: An optional path to a config json file to override the default configuration.
+* __data-uri__: The path to the IIIF manifest.
+* __data-sequenceindex__: The initial sequence within the manifest to display.
+* __data-canvasindex__: The initial canvas to display.
+* __data-zoom__: An attribute specific to the OpenSeadragon extension that specifies the initial zoom level.
 
 Plus an embed.js script tag which handles creating the iframe to bootstrap the UV within the containing div.
 
