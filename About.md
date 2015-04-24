@@ -43,7 +43,7 @@ This project added many new features, including:
 * Right-to-left and top-to-bottom manifests support
 * An acknowledgements overlay box
 
-After successful delivery, we were engaged by the __National Library of Wales__ to include to following features:
+After successful delivery, we were engaged by the __National Library of Wales__ to include the following features:
 
 * Internationisation using http://transifex.com
 * A language toggle option
