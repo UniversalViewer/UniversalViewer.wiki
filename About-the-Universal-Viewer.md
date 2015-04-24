@@ -6,7 +6,7 @@ The Wellcome Player was designed to make [Wellcome Library](http://wellcomelibra
 
     http://wellcomelibrary.org/player/b18035723
 
-* __Camberwell 1944__ (crowdsourced transcriptions)
+* __Camberwell 1944__ 
 
     http://wellcomelibrary.org/moh/report/b18219354
 
