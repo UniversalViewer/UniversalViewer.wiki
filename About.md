@@ -46,6 +46,6 @@ This project added many new features, including:
 After successful delivery, we were engaged by the __National Library of Wales__ to include to following features:
 
 * Internationisation using http://transifex.com
-* A language toggle button
+* A language toggle option
 
 A community of users has since grown around this project. We're really excited to see what comes next!
