@@ -30,7 +30,7 @@ The Wellcome Player was designed to make [Wellcome Library](http://wellcomelibra
 
 The Player was then generously [open sourced](http://blog.wellcomelibrary.org/2014/02/open-sourcing-the-library/) on Github by the Wellcome Library. 
 
-In 2014 we were asked by the British Library to produce a proof of concept with the Wellcome Player consuming IIIF manifests.
+In 2014 we were asked by the __British Library__ to produce a proof of concept with the Wellcome Player consuming IIIF manifests.
 
 Shortly afterwards we were engaged to produce the "Universal Viewer", an app designed to replace the existing viewers on their site, with an initial focus on books and manuscripts.
 
@@ -42,7 +42,7 @@ This project added many new features, including:
 * An automated test suite
 * Right-to-left and top-to-bottom manifests support
 
-After successful delivery, we were engaged by the National Library of Wales to include to following features:
+After successful delivery, we were engaged by the __National Library of Wales__ to include to following features:
 
 * Internationisation using http://transifex.com
 * A language toggle button
