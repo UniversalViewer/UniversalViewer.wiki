@@ -41,6 +41,7 @@ This project added many new features, including:
 * The "full expand" thumbs menu
 * An automated test suite
 * Right-to-left and top-to-bottom manifests support
+* An acknowledgements overlay box
 
 After successful delivery, we were engaged by the __National Library of Wales__ to include to following features:
 
