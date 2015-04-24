@@ -18,7 +18,7 @@ This will do a debug build of the viewer and open a browser window at this addre
 
 You will notice at the top of the viewer there is a light grey bar with navigation controls. We will create our own theme that sets the background colour to a darker shade.
 
-If you examine the `UniversalViewer/src/themes/uv-default-theme` directory, you can see that this is a git submodule (https://github.com/britishlibrary/UniversalViewerDefaultTheme). In your terminal, navigate into this directory `cd src/themes/uv-default-theme` and checkout a new branch called "tutorial":
+If you examine the `universalviewer/src/themes/uv-default-theme` directory, you can see that this is a git submodule (https://github.com/UniversalViewer/default-theme). In your terminal, navigate into this directory `cd src/themes/uv-default-theme` and checkout a new branch called "tutorial":
 
 `git checkout -b tutorial`
 
