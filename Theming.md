@@ -49,7 +49,7 @@ Now run:
 
 and when finished compiling, refresh `http://localhost:8001/examples/` to see the changes.
 
-The previous/next and settings buttons are now less prominent. Let's alter the settings button, In Photoshop, create a new 30x30px image. Draw 3 horizontal lines in a light shade of grey and save to web as a png with transparent background. Name it `settings.png`.
+Let's alter the settings button, In Photoshop, create a new 30x30px image. Draw 3 horizontal lines in a light shade of grey and save to web as a png with transparent background. Name it `settings.png`.
 
 Now copy `settings.png` to `src/themes/en-GB-theme/img/` and refresh the browser.
 
