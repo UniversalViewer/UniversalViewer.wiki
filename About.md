@@ -36,7 +36,7 @@ Shortly afterwards we were engaged to produce the "Universal Viewer", an app des
 
 This project added many new features, including:
 
-* "two-up" mode
+* "Two-up" mode
 * The settings dialogue
 * The "full expand" thumbs menu
 * An automated test suite
