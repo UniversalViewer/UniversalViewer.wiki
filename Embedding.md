@@ -1,6 +1,9 @@
 When clicking on the UV's embed button in the footer you will see a dialogue similar to those provided by video sharing sites that allows you to copy and paste some code to embed the player in your own site.
 
-    <div class="uv" data-locale="en-GB:English (GB)" data-config="" data-uri="http://wellcomelibrary.org/iiif/b18035978/manifest" data-sequenceindex="0" data-canvasindex="18" data-zoom="1.1058,0.4018,0.3927,0.3154" data-rotation="0" style="width:560px; height:420px; background-color: #000"></div>
+```
+<div class="uv" data-locale="en-GB:English (GB)" data-config="" data-uri="http://wellcomelibrary.org/iiif/b18035723/manifest" data-sequenceindex="0" data-canvasindex="1" data-zoom="0,-0.1218,2,1.6062" data-rotation="0" style="width:560px; height:420px; background-color: #000"></div>
+<script type="text/javascript" id="embedUV" src="http://universalviewer.azurewebsites.net/build/uv-1.1.0/js/embed.js"></script><script type="text/javascript">/* wordpress fix */</script>
+```
 
 This consists of a div with data attributes:
 
