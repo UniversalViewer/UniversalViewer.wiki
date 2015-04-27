@@ -5,6 +5,8 @@ When clicking on the UV's embed button in the footer you will see a dialogue sim
 <script type="text/javascript" id="embedUV" src="http://universalviewer.azurewebsites.net/build/uv-1.1.0/js/embed.js"></script><script type="text/javascript">/* wordpress fix */</script>
 ```
 
+(Code taken from http://universalviewer.azurewebsites.net/)
+
 This consists of a div with the following available data- attributes:
 
 ###data-locale
