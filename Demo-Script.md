@@ -1,10 +1,10 @@
 This is a script for the [demo-site](https://github.com/UniversalViewer/demo-site) of the Universal Viewer.
 
-[About](https://github.com/UniversalViewer/universalviewer/wiki/About)
+* [About](https://github.com/UniversalViewer/universalviewer/wiki/About)
 
-[Embedding](https://github.com/UniversalViewer/universalviewer/wiki/Embedding)
+* [Embedding](https://github.com/UniversalViewer/universalviewer/wiki/Embedding)
 
-Copy the example embed code and add to index.html
+* Copy the example embed code and add to index.html
 
 All instances of the UV wherever hosted use the same embed code, the only difference is that url params get updated when on the home domain (if a single instance). Show the zoom params updating on http://universalviewer.azurewebsites.net and not on demo-site.
 
