@@ -42,7 +42,7 @@ The path to the [IIIF manifest](http://iiif.io/api/presentation/2.0/) for the UV
 
 The initial sequence within the IIIF manifest to display.
 
--###data-canvasindex
+###data-canvasindex
 
 The initial canvas within the sequence to display.
 
