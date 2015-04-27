@@ -13,9 +13,11 @@ The default language. This can be a comma separate list of ([supported](https://
 
     en-GB:English,cy-GB:Welsh
 
+Here we see the order of precendence (en-GB, then cy-GB), and the label to use in the UV (English, Welsh).
+
 ###data-config
 
-An optional path to a config json file to extend the default configuration. This can contain only a single setting if required, such as:
+An optional path to a config json file to extend the default configuration. This can contain only a single setting if desired, such as:
 
 ```
     {
@@ -34,21 +36,21 @@ An optional path to a config json file to extend the default configuration. This
 
 ###data-uri
 
-The path to the [IIIF manifest](http://iiif.io/api/presentation/2.0/).
+The path to the [IIIF manifest](http://iiif.io/api/presentation/2.0/) for the UV to load.
 
 ###data-sequenceindex
 
-The initial sequence within the manifest to display.
+The initial sequence within the IIIF manifest to display.
 
 -###data-canvasindex
 
-The initial canvas to display.
+The initial canvas within the sequence to display.
 
-###data-no-load
+###data-no-load (optional)
 
 Prevents embed.js from loading the UV in the containing `div` element.
 
-###data-zoom
+###data-zoom (optional)
 
 An attribute specific to the [OpenSeadragon extension](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension) that specifies the initial zoom level.
 
@@ -68,6 +70,6 @@ Here you can see that the sequence index (`si`) is `0`, the canvas index (`ci`) 
 
 This URL can be shared and acts as a way of bookmarking specific locations within a document.
 
-Another difference when embedding outside of the home domain is that the UV is given an extra class of `embedded` on the #app div. This permits different styling when hosted "off-site", for example adding the logo for your institution.
+Another difference when embedding outside of the home domain is that the UV is given an extra class of `embedded` on the #app div. This permits different styling when hosted "off-domain", for example adding the logo for your institution.
 
-Also, note that the hash parameters are only available on the home domain when there is a single instance of the UV per page.
+Note that the hash parameters are only available on the home domain when there is a __single instance__ of the UV per page.
