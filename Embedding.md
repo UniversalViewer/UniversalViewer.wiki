@@ -9,7 +9,7 @@ This consists of a div with data attributes:
 
 * __data-locale__: The default language. This can be a comma separate list of ([supported](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension/l10n)) locales in order of precedence.
 * __data-config__: An optional path to a config json file to override the default configuration.
-* __data-uri__: The path to the IIIF manifest.
+* __data-uri__: The path to the [IIIF manifest](http://iiif.io/api/presentation/2.0/).
 * __data-sequenceindex__: The initial sequence within the manifest to display.
 * __data-canvasindex__: The initial canvas to display.
 * __data-noload__: Prevents embed.js from loading the UV in the containing `div` element.
@@ -28,5 +28,3 @@ Here you can see that the sequence index (`si`) is `0`, the canvas index (`ci`) 
 This URL can be shared and acts as a way of bookmarking specific locations within a document.
 
 Another difference when embedding outside of the home domain is that the UV is given an extra class of `embedded` on the #app div. This permits different styling when hosted "off-site", for example adding the logo for your institution.
-
-IIIF Presentation API docs: http://iiif.io/api/presentation/2.0/
