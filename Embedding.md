@@ -8,7 +8,21 @@ When clicking on the UV's embed button in the footer you will see a dialogue sim
 This consists of a div with data attributes:
 
 * __data-locale__: The default language. This can be a comma separate list of ([supported](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension/l10n)) locales in order of precedence. e.g. "en-GB:English,cy-GB:Welsh"
-* __data-config__: An optional path to a config json file to override the default configuration.
+* __data-config__: An optional path to a config json file to extend the default configuration. This can contain only a single setting if required, such as:
+
+    {
+        "modules":
+        {
+            "pagingHeaderPanel":
+            {
+                "options":
+                {
+                    "localeToggleEnabled": true
+                }
+            }
+        }
+    }
+
 * __data-uri__: The path to the [IIIF manifest](http://iiif.io/api/presentation/2.0/).
 * __data-sequenceindex__: The initial sequence within the manifest to display.
 * __data-canvasindex__: The initial canvas to display.
