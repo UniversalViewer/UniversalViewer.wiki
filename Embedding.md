@@ -12,7 +12,7 @@ This consists of a div with data attributes:
 * __data-uri__: The path to the [IIIF manifest](http://iiif.io/api/presentation/2.0/).
 * __data-sequenceindex__: The initial sequence within the manifest to display.
 * __data-canvasindex__: The initial canvas to display.
-* __data-noload__: Prevents embed.js from loading the UV in the containing `div` element.
+* __data-no-load__: Prevents embed.js from loading the UV in the containing `div` element.
 * __data-zoom__: An attribute specific to the [OpenSeadragon extension](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension) that specifies the initial zoom level.
 
 Plus an embed.js script tag which handles loading the UV within the containing `div` element.
