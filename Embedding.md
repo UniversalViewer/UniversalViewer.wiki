@@ -52,7 +52,6 @@ Prevents embed.js from loading the UV in the containing `div` element.
 
 An attribute specific to the [OpenSeadragon extension](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension) that specifies the initial zoom level.
 
-***
 
 A script tag pointing to an embed.js is also included. This handles creating an iframe to load the UV's `app.html` within the containing `div` element. It also takes care of passing the various data- attributes to the UV and wires up event handlers for the UV to communicate with the containing page.
 
