@@ -7,11 +7,13 @@ When clicking on the UV's embed button in the footer you will see a dialogue sim
 
 This consists of a div with data attributes:
 
-##data-locale
+###data-locale
 
-The default language. This can be a comma separate list of ([supported](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension/l10n)) locales in order of precedence. e.g. "en-GB:English,cy-GB:Welsh"
+The default language. This can be a comma separate list of ([supported](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension/l10n)) locales in order of precedence. e.g:
 
-##data-config
+    en-GB:English,cy-GB:Welsh
+
+###data-config
 
 An optional path to a config json file to extend the default configuration. This can contain only a single setting if required, such as:
 
@@ -30,23 +32,23 @@ An optional path to a config json file to extend the default configuration. This
     }
 ```
 
-##data-uri
+###data-uri
 
 The path to the [IIIF manifest](http://iiif.io/api/presentation/2.0/).
 
-##data-sequenceindex
+###data-sequenceindex
 
 The initial sequence within the manifest to display.
 
-##data-canvasindex
+###data-canvasindex
 
 The initial canvas to display.
 
-##data-no-load
+###data-no-load
 
 Prevents embed.js from loading the UV in the containing `div` element.
 
-##data-zoom
+###data-zoom
 
 An attribute specific to the [OpenSeadragon extension](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension) that specifies the initial zoom level.
 
