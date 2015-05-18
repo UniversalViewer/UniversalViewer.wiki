@@ -21,8 +21,9 @@ The initial canvas within the sequence to display.
 
 ###data-config
 
-- **Type**: string
-- **Default**: ""
+**Type**: string
+
+**Default**: ""
 
 **Description**
 
@@ -45,8 +46,9 @@ An optional path to a config json file to extend the default configuration. This
 
 ###data-fullscreen
 
-- **Type**: boolean
-- **Default**: false
+**Type**: boolean
+
+**Default**: false
 
 **Description**
 
@@ -54,8 +56,9 @@ Instructs the UV to open in full screen mode.
 
 ###data-no-load
 
-- **Type**: boolean
-- **Default**: false
+**Type**: boolean
+
+**Default**: false
 
 **Description**
 
@@ -63,8 +66,9 @@ Prevents embed.js from loading the UV in the containing `div` element.
 
 ###data-locale
 
-- **Type**: string
-- **Default**: "en-GB"
+**Type**: string
+
+**Default**: "en-GB"
 
 **Description**
 
@@ -76,8 +80,9 @@ Here we see the order of precendence (en-GB, then cy-GB), and the label to use i
 
 ###data-uri (required)
 
-- **Type**: string
-- **Default**: ""
+**Type**: string
+
+**Default**: ""
 
 **Description**
 
@@ -85,8 +90,9 @@ The path to the [IIIF manifest](http://iiif.io/api/presentation/2.0/) for the UV
 
 ###data-rotation
 
-- **Type**: number
-- **Default**: 0
+**Type**: number
+
+**Default**: 0
 
 **Description**
 
@@ -96,8 +102,9 @@ Specifies the initial image rotation. Accepts values of 0, 90, 180, 270.
 
 ###data-sequenceindex
 
-- **Type**: number
-- **Default**: 0
+**Type**: number
+
+**Default**: 0
 
 **Description**
 
@@ -105,8 +112,9 @@ The initial sequence within the IIIF manifest to display.
 
 ###data-zoom
 
-- **Type**: string
-- **Default**: ""
+**Type**: string
+
+**Default**: ""
 
 **Description**
 
