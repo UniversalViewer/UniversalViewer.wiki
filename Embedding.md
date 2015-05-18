@@ -9,11 +9,11 @@ When clicking on the UV's embed button in the footer you will see a dialogue sim
 
 This consists of a div with the following available data- attributes:
 
-###data-canvasindex
+###data-canvasindex (optional)
 
 The initial canvas within the sequence to display.
 
-###data-config
+###data-config (optional)
 
 An optional path to a config json file to extend the default configuration. This can contain only a single setting if desired, such as:
 
@@ -40,18 +40,19 @@ Instructs the UV to open in full screen mode.
 
 Prevents embed.js from loading the UV in the containing `div` element.
 
-###data-locale
+###data-locale (optional)
 
 The default language. This can be a comma separate list of ([supported](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension/l10n)) locales in order of precedence. e.g:
 
     en-GB:English,cy-GB:Welsh
 
 Here we see the order of precendence (en-GB, then cy-GB), and the label to use in the UV (English, Welsh).
+
 ###data-uri
 
 The path to the [IIIF manifest](http://iiif.io/api/presentation/2.0/) for the UV to load.
 
-###data-sequenceindex
+###data-sequenceindex (optional)
 
 The initial sequence within the IIIF manifest to display.
 
