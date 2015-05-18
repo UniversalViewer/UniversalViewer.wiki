@@ -12,7 +12,9 @@ This consists of a div with the following available data- attributes:
 ###data-canvasindex
 
 **Type**: number
+
 **Default**: 0
+
 **Description**
 
 The initial canvas within the sequence to display.
