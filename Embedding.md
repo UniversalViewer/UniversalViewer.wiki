@@ -9,13 +9,9 @@ When clicking on the UV's embed button in the footer you will see a dialogue sim
 
 This consists of a div with the following available data- attributes:
 
-###data-locale
+###data-canvasindex
 
-The default language. This can be a comma separate list of ([supported](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension/l10n)) locales in order of precedence. e.g:
-
-    en-GB:English,cy-GB:Welsh
-
-Here we see the order of precendence (en-GB, then cy-GB), and the label to use in the UV (English, Welsh).
+The initial canvas within the sequence to display.
 
 ###data-config
 
@@ -36,6 +32,21 @@ An optional path to a config json file to extend the default configuration. This
     }
 ```
 
+###data-fullscreen (optional)
+
+Instructs the UV to open in full screen mode.
+
+###data-no-load (optional)
+
+Prevents embed.js from loading the UV in the containing `div` element.
+
+###data-locale
+
+The default language. This can be a comma separate list of ([supported](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension/l10n)) locales in order of precedence. e.g:
+
+    en-GB:English,cy-GB:Welsh
+
+Here we see the order of precendence (en-GB, then cy-GB), and the label to use in the UV (English, Welsh).
 ###data-uri
 
 The path to the [IIIF manifest](http://iiif.io/api/presentation/2.0/) for the UV to load.
@@ -43,14 +54,6 @@ The path to the [IIIF manifest](http://iiif.io/api/presentation/2.0/) for the UV
 ###data-sequenceindex
 
 The initial sequence within the IIIF manifest to display.
-
-###data-canvasindex
-
-The initial canvas within the sequence to display.
-
-###data-no-load (optional)
-
-Prevents embed.js from loading the UV in the containing `div` element.
 
 ###data-zoom (optional)
 
