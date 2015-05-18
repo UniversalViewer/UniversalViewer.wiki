@@ -9,11 +9,14 @@ When clicking on the UV's embed button in the footer you will see a dialogue sim
 
 This consists of a div with the following available data- attributes:
 
-###data-canvasindex (optional)
+###data-canvasindex
 
 The initial canvas within the sequence to display.
 
-###data-config (optional)
+Type: number
+Default: 0
+
+###data-config
 
 An optional path to a config json file to extend the default configuration. This can contain only a single setting if desired, such as:
 
@@ -32,15 +35,24 @@ An optional path to a config json file to extend the default configuration. This
     }
 ```
 
-###data-fullscreen (optional)
+Type: string
+Default: ""
+
+###data-fullscreen
 
 Instructs the UV to open in full screen mode.
 
-###data-no-load (optional)
+Type: boolean
+Default: false
+
+###data-no-load
 
 Prevents embed.js from loading the UV in the containing `div` element.
 
-###data-locale (optional)
+Type: boolean
+Default: false
+
+###data-locale
 
 The default language. This can be a comma separate list of ([supported](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension/l10n)) locales in order of precedence. e.g:
 
@@ -48,17 +60,41 @@ The default language. This can be a comma separate list of ([supported](https://
 
 Here we see the order of precendence (en-GB, then cy-GB), and the label to use in the UV (English, Welsh).
 
-###data-uri
+Type: string
+Default: "en-GB"
+
+###data-uri (required)
 
 The path to the [IIIF manifest](http://iiif.io/api/presentation/2.0/) for the UV to load.
 
-###data-sequenceindex (optional)
+Type: string
+
+###data-rotation
+
+*Specific to the [OpenSeadragon extension]*(https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension) 
+
+Specifies the initial image rotation. Accepts values of 0, 90, 180, 270.
+
+Type: number
+Default: 0
+
+###data-sequenceindex
 
 The initial sequence within the IIIF manifest to display.
 
-###data-zoom (optional)
+Type: number
+Default: 0
 
-An attribute specific to the [OpenSeadragon extension](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension) that specifies the initial zoom level.
+###data-zoom
+
+- *Type*: string
+- *Default*: ""
+
+*Description*
+
+_Specific to the [OpenSeadragon extension](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension)_
+
+Specifies the initial image zoom bounding box e.g. 0.2082,0.3902,0.5879,0.4619
 
 ...
 
