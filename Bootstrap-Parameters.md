@@ -16,7 +16,7 @@
 
 - **isReload**: boolean
 
-    False when the UV first loads. An action requiring a reload such as changing the language sets this to true. Prevents the EasyXDM socket from being created more than once.
+    False when the UV first loads. An action requiring a reload such as changing the language sets this to true. Prevents the easyXDM socket from being created more than once.
 
 - **locale**: string
     
