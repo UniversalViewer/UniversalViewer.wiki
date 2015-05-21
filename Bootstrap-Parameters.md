@@ -12,7 +12,7 @@
 
 - **isHomeDomain**: boolean
 
-    If the UV is embedded on the same domain as its embed.js this is true, otherwise false. Useful for customising the UV interface e.g. showing an institution's logo when embedded outside the main site. IF not embedded on the home domain, [hash parameters](https://github.com/UniversalViewer/universalviewer/wiki/Embedding#hash-parameters) are not updated.
+    If the UV is embedded on the same domain as its embed.js this is true, otherwise false. Useful for customising the UV interface e.g. showing an institution's logo when embedded outside the main site. If not embedded on the home domain, [hash parameters](https://github.com/UniversalViewer/universalviewer/wiki/Embedding#hash-parameters) are not updated.
 
 - **isReload**: boolean
 
