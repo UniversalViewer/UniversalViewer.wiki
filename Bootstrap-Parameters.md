@@ -20,7 +20,7 @@
 
 - **locale**: string
     
-    The [data-locale](https://github.com/UniversalViewer/universalviewer/wiki/Embedding#data-locale)passed by the embed code.
+    The [data-locale](https://github.com/UniversalViewer/universalviewer/wiki/Embedding#data-locale) parameter passed by the embed code.
 
 - **embedDomain**: string
 
