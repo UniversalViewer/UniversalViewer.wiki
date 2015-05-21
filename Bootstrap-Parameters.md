@@ -8,7 +8,7 @@
 
 - **jsonp**: boolean
 
-  The [data-jsonp](https://github.com/UniversalViewer/universalviewer/wiki/Embedding#data-jsonp) passed by the embed code.
+  The [data-jsonp](https://github.com/UniversalViewer/universalviewer/wiki/Embedding#data-jsonp) parameter passed by the embed code.
 
 - **isHomeDomain**: boolean
 
