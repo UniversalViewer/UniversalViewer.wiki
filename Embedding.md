@@ -56,13 +56,17 @@ Instructs the UV to open in full screen mode.
 
 Forces the UV to use JSONP to load manifest and info.json files. The default behaviour is to use JSONP for IE<10.
 
-###data-no-load
+###data-lightbox
 
 **Type**: boolean
 
 **Default**: false
 
-Prevents embed.js from loading the UV in the containing `div` element.
+Specifies whether the UV is in lightbox mode. To use, put an image inside the embedding div e.g:
+
+    <div class="uv" data-uri="http://wellcomelibrary.org/iiif/b18035723/manifest" style="width:800px; height:600px; background-color: #000">
+        <img src="poster-image.jpg" />
+    </div>
 
 ###data-locale
 
@@ -75,6 +79,14 @@ The default language. This can be a comma separate list of [supported](https://g
     en-GB:English,cy-GB:Welsh
 
 Here we see the order of precendence (en-GB, then cy-GB), and the label to use in the UV (English, Welsh).
+
+###data-no-load
+
+**Type**: boolean
+
+**Default**: false
+
+Prevents embed.js from loading the UV in the containing `div` element.
 
 ###data-uri (required)
 
