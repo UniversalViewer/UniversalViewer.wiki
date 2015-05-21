@@ -70,7 +70,7 @@ Prevents embed.js from loading the UV in the containing `div` element.
 
 **Default**: "en-GB"
 
-The default language. This can be a comma separate list of ([supported](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension/l10n)) locales in order of precedence. e.g:
+The default language. This can be a comma separate list of [supported](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension/l10n) locales in order of precedence. e.g:
 
     en-GB:English,cy-GB:Welsh
 
