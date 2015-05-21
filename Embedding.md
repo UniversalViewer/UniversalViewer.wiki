@@ -48,6 +48,14 @@ An optional path to a config json file to extend the default configuration. This
 
 Instructs the UV to open in full screen mode.
 
+###data-jsonp
+
+**Type**: boolean
+
+**Default**: false
+
+Forces the UV to use JSONP to load manifest and info.json files. The default behaviour is to use JSONP for IE<10.
+
 ###data-no-load
 
 **Type**: boolean
