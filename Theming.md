@@ -41,7 +41,7 @@ to
         height: 40px;
     }
 
-We have changed the background-color to use the variable @panel-dark-bg (see variables.less), and changed the text color to #fff to make it visible.
+We have changed the `background-color` to use the variable `@panel-dark-bg` (see `variables.less`), and changed the text color to `#fff` to make it visible.
 
 Now run:
 
