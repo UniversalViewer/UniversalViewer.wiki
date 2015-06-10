@@ -52,9 +52,16 @@ Instructs the UV to open in full screen mode.
 
 **Type**: boolean
 
-**Default**: false
+**Default**: undefined
 
-Forces the UV to use JSONP to load manifest and info.json files. The default behaviour is to use JSONP for IE<10.
+- undefined
+  defaults to using CORS, except for IE<10 where JSONP is used.
+
+- true
+  JSONP is forced.
+
+- false
+  CORS is forced.
 
 ###data-lightbox
 
