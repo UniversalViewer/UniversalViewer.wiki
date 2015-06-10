@@ -150,6 +150,6 @@ Here you can see that the sequence index (`si`) is `0`, the canvas index (`ci`) 
 
 This URL can be shared and acts as a way of bookmarking specific locations within a document.
 
-Another difference when embedding outside of the home domain is that the UV is given an extra class of `embedded` on the #app div. This permits different styling when hosted "off-domain", for example adding the logo for your institution.
+Another difference when embedding outside of the home domain is that the UV is given an extra class of `embedded` on the `#app` div. This permits different styling when hosted "off-domain", for example adding the logo for your institution.
 
 Note that the hash parameters are only available on the home domain when there is a __single instance__ of the UV per page.
