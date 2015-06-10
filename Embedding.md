@@ -55,12 +55,15 @@ Instructs the UV to open in full screen mode.
 **Default**: undefined
 
 - undefined
-  defaults to using CORS, except for IE<10 where JSONP is used.
+
+  defaults to CORS, except for IE<10 where JSONP is used.
 
 - true
+
   JSONP is forced.
 
 - false
+
   CORS is forced.
 
 ###data-lightbox
