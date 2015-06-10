@@ -61,4 +61,4 @@ Any image for any module can be overridden using this method. The images contain
         }
     }
 
-the `@img-path` variable is scoped to the main theme (see theme.less) so the image path resolves to `src/themes/en-GB-theme/img/first.png`.
+the `@img-path` variable is scoped to the main theme (see `theme.less`) so the image path resolves to `src/themes/en-GB-theme/img/first.png`.
