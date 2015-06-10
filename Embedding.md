@@ -54,15 +54,15 @@ Instructs the UV to open in full screen mode.
 
 **Default**: undefined
 
-- undefined
+- **undefined**
 
   defaults to CORS, except for IE<10 where JSONP is used.
 
-- true
+- **true**
 
   JSONP is forced.
 
-- false
+- **false**
 
   CORS is forced.
 
