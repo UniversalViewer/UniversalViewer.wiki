@@ -40,13 +40,9 @@ Now run:
 
     grunt serve
 
-You will notice at the top of the viewer there is a light grey bar with navigation controls. We will create our own theme that sets the background colour to a darker shade.
+You will notice at the top of the viewer there is a light grey bar with navigation controls. We will create our own theme that sets the background colour to a lighter shade.
 
-If you examine the `universalviewer/src/themes/en-GB-theme` directory, you can see that this is a git submodule (https://github.com/UniversalViewer/en-GB-theme). In your terminal, navigate into this directory `cd src/themes/en-GB-theme` and checkout a new branch called "tutorial":
-
-`git checkout -b tutorial`
-
-Now open `src/themes/en-GB-theme/theme.less`
+Back in your forked theme project, open `/theme.less`
 
 Change
 
@@ -60,12 +56,20 @@ to
 
     .headerPanel{
         position: relative;
-        background-color: @panel-dark-bg;
-        color: #fff;
+        background-color: @panel-light-bg;
+        color: #000;
         height: 40px;
     }
 
-We have changed the `background-color` to use the variable `@panel-dark-bg` (see `variables.less`), and changed the text color to `#fff` to make it visible.
+We have changed the `background-color` to use the variable `@panel-light-bg` (see `variables.less`), and changed the text color to `#000` to make it visible.
+
+Commit your changes to the forked theme and push.
+
+Now return to the UV project and run:
+
+    bower update
+
+This will get the latest copy of your theme and copy it to `src/themes`.
 
 Now run:
 
@@ -75,9 +79,11 @@ and when finished compiling, refresh `http://localhost:8001/examples/` to see th
 
 Let's alter the settings button, In Photoshop, create a new 30x30px image. Draw 3 horizontal lines in a light shade of grey and save to web as a png with transparent background. Name it `settings.png`.
 
-Now copy `settings.png` to `src/themes/en-GB-theme/img/` and refresh the browser.
+In your forked theme, copy `settings.png` to `img/settings.png`.
 
-Any image for any module can be overridden using this method. The images contained in `uv-pagingheaderpanel-module/img` are just defaults. If we wanted to override `uv-pagingheaderpanel-module/img/first.png` we could save a new `first.png` to `src/themes/en-GB-theme/img/` and in `src/themes/en-GB-theme/header-panel.less` we could set:
+As before, commit and push your changes to the forked theme, then in the UV project run `bower update`. Refresh the browser to see the new settings image.
+
+Any image for any module can be overridden using this method. The images contained in `uv-pagingheaderpanel-module/img` are just defaults. If we wanted to override `uv-pagingheaderpanel-module/img/first.png` we could save a new `first.png` to `img/first.png` and in `header-panel.less` we could set:
 
     .headerPanel{
         .first{
@@ -85,4 +91,4 @@ Any image for any module can be overridden using this method. The images contain
         }
     }
 
-the `@img-path` variable is scoped to the main theme (see `theme.less`) so the image path resolves to `src/themes/en-GB-theme/img/first.png`.
+the `@img-path` variable is scoped to the main theme (see `theme.less`) so the image path resolves to `img/first.png`.
