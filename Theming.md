@@ -34,6 +34,8 @@ Back in the UV project, update `bower.json` to include the path to your forked t
         "uv-custom-theme": "mygithubprofile/uv-en-GB-theme"
     }
 
+In `src/extensions/uv-seadragon-extension/config/en-GB.json` change the `options.theme` property to `uv-custom-theme`. **Note** this is not the recommended way to customise a fork of the UV. Normally you would use the `data-config` to do this: https://github.com/UniversalViewer/universalviewer/wiki/Embedding#data-config
+
 Now run:
 
     grunt serve
