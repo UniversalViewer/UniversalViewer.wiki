@@ -2,19 +2,41 @@ This guide will show you how to set up and run the Universal Viewer on your comp
 
 ###Setup
 
-Follow the 'First Time Setup' instructions in the Universal Viewer's readme:
+First fork the UV to your github profile.
+
+Then follow the 'First Time Setup' instructions in the Universal Viewer's readme:
 
 https://github.com/UniversalViewer/universalviewer
 
-Now, inside the UniversalViewer directory, run:
+Now, inside the `universalviewer` directory, run:
 
 `grunt serve`
 
-This will do a debug build of the viewer and open a browser window at this address:
+This will do a debug build of the viewer and opens a browser window at this address:
 
 `http://localhost:8001/examples/`
 
 ###Theming
+
+The UV uses bower to manage themes. If you look in the `bower_components` directory, you can see the default themes installed. After installing they are copied to the `src/themes` directory.
+
+These are named after the locale they support as each language has its own unique screen real-estate and text-flow requirements.
+
+Fork the uv-en-GB-theme found here: https://github.com/UniversalViewer/uv-en-GB-theme to your Github profile.
+
+Now clone it to your desktop as you normally would for any Github repo.
+
+Back in the UV project, update `bower.json` to include the path to your forked theme, e.g:
+
+    "dependencies": {
+        "uv-cy-GB-theme": "UniversalViewer/uv-cy-GB-theme",
+        "uv-en-GB-theme": "UniversalViewer/uv-en-GB-theme",
+        "uv-custom-theme": "mygithubprofile/uv-en-GB-theme"
+    }
+
+Now run:
+
+    grunt serve
 
 You will notice at the top of the viewer there is a light grey bar with navigation controls. We will create our own theme that sets the background colour to a darker shade.
 
