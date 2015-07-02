@@ -153,3 +153,7 @@ This URL can be shared and acts as a way of bookmarking specific locations withi
 Another difference when embedding outside of the home domain is that the UV is given an extra class of `embedded` on the `#app` div. This permits different styling when hosted "off-domain", for example adding the logo for your institution.
 
 Note that the hash parameters are only available on the home domain when there is a __single instance__ of the UV per page.
+
+##Containing page CSS
+
+CSS styles of the containing page can have adverse effects on the UV when toggling full screen mode. Avoid using `overflow:hidden` on ancestor elements as this will cause the UV to be invisible in full screen mode where it overflows. Also avoid setting a fixed height/width on the UV iframe, as this causes the UV not to fill the entire screen in full screen mode.
