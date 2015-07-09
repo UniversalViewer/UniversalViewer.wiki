@@ -1,4 +1,4 @@
-- http://digital.bodleian.ox.ac.uk/inquire/Discover/Search/#/?p=c+2,t+euclid
+- http://digital.bodleian.ox.ac.uk/inquire/Discover/Search/#/?p=c+2,t+euclid,rsrs+0,rsps+10,fa+,so+ox%3Asort%5Easc,scids+,pid+,vi+
 
   (click on the UV icon)
 
