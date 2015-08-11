@@ -4,4 +4,4 @@ This editor allows you to change any (configurable) aspect of the UV, such as th
 
 To use the generated configuration, click on the button labelled "JSON" either at the root level or for a specific module. You can override the UV configuration JSON using the [`data-config` attribute](https://github.com/UniversalViewer/universalviewer/wiki/Embedding#data-config).
 
-<img src="https://lh3.googleusercontent.com/CK1kqxhheKLmHIUrV55NbXEyoFf6a1iYGyDahTpO2kzTRAe76YsU22qVgUwOLseN8pq7zlXjHcVAW8Q=w1896-h775" />
+<img src="https://github.com/UniversalViewer/assets/blob/master/config1.gif?raw=true" />
