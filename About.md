@@ -1,6 +1,6 @@
 The UV started life in 2013 as the [Wellcome Player](https://github.com/wellcomelibrary/player).
 
-The Wellcome Player was designed to make [Wellcome Library](http://wellcomelibrary.org) content accessible to the public. It uses a [custom package format](http://player.digirati.co.uk/data-model.html) that supports OpenSeadragon DZI, mp3, mp4, and PDF assets.
+The Wellcome Player was designed to make [Wellcome Library](http://wellcomelibrary.org) content accessible to the public. It used a [custom package format](http://player.digirati.co.uk/data-model.html) that supports OpenSeadragon DZI, mp3, mp4, and PDF assets.
 
 * __Wunder der Vererbung__ (book)
 
