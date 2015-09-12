@@ -17,6 +17,14 @@ This consists of a div with the following available data- attributes:
 
 The initial canvas within the sequence to display.
 
+###data-collectionindex
+
+**Type**: number
+
+**Default**: 0
+
+The initial collection to display.
+
 ###data-config
 
 **Type**: string
@@ -89,6 +97,14 @@ The default language. This can be a comma separate list of [supported](https://g
     en-GB:English,cy-GB:Welsh
 
 Here we see the order of precendence (en-GB, then cy-GB), and the label to use in the UV (English, Welsh).
+
+###data-manifestindex
+
+**Type**: number
+
+**Default**: 0
+
+The initial manifest to display.
 
 ###data-no-load
 
