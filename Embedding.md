@@ -160,9 +160,9 @@ If you view the source of http://universalviewer.azurewebsites.net, and examine 
 
 When embedding the UV on the same domain as its embed.js file, the UV understands that it is hosted on its "home domain" and behaves differently. When on the home domain, hash parameters are appended to the URL when navigating to the previous/next page or zooming in and out e.g. 
 
-    http://universalviewer.azurewebsites.net/#?si=0&ci=17&z=-0.0002%2C0.4261%2C0.6698%2C0.5379
+    http://universalviewer.azurewebsites.net/#?s=0&cv=17&z=-0.0002%2C0.4261%2C0.6698%2C0.5379
 
-Here you can see that the sequence index (`si`) is `0`, the canvas index (`ci`) is `17`, and the zoom level `z` is a URL-escaped set of 4 coordinates defining a bounding box.
+Here you can see that the sequence index (`s`) is `0`, the canvas index (`cv`) is `17`, and the zoom level `z` is a URL-escaped set of 4 coordinates defining a bounding box.
 
 This URL can be shared and acts as a way of bookmarking specific locations within a document.
 
