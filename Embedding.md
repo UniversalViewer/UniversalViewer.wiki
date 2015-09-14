@@ -82,7 +82,7 @@ Instructs the UV to open in full screen mode.
 
 Specifies whether the UV is in lightbox mode. To use, put an image inside the embedding div e.g:
 
-    <div class="uv" data-uri="http://wellcomelibrary.org/iiif/b18035723/manifest" style="width:800px; height:600px; background-color: #000">
+    <div class="uv" data-uri="http://wellcomelibrary.org/iiif/b18035723/manifest" data-lightbox="true" style="width:800px; height:600px; background-color: #000">
         <img src="poster-image.jpg" />
     </div>
 
