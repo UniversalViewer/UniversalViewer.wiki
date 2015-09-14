@@ -1,3 +1,5 @@
+- http://wellcomelibrary.org/item/b18035723
+
 - http://digital.library.villanova.edu/Item/vudl:24299/Viewer#?si=0&ci=0
 
 - http://digital.bodleian.ox.ac.uk/inquire/Discover/Search/#/?p=c+2,t+euclid,rsrs+0,rsps+10,fa+,so+ox%3Asort%5Easc,scids+,pid+,vi+
