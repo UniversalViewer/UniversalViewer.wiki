@@ -2,4 +2,4 @@
 * [Embedding](https://github.com/UniversalViewer/universalviewer/wiki/Embedding)
 * [Configuration](https://github.com/UniversalViewer/universalviewer/wiki/Configuration)
 * [Tutorials](https://github.com/UniversalViewer/universalviewer/wiki/Tutorials)
-* [Examples of Use](https://github.com/UniversalViewer/universalviewer/wiki/ExamplesOfUse)
+* [Examples of Use](https://github.com/UniversalViewer/universalviewer/wiki/Examples-of-Use)
