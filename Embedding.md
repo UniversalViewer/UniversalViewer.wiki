@@ -172,4 +172,6 @@ Note that the hash parameters are only available on the home domain when there i
 
 ##Containing page CSS
 
+>Issues limited to IE < 11
+
 CSS styles of the containing page can have adverse effects on the UV when toggling full screen mode. Avoid using `overflow:hidden` on ancestor elements as this will cause the UV to be invisible in full screen mode where it overflows. Also avoid setting a fixed height/width on the UV iframe, as this causes the UV not to fill the entire screen in full screen mode.
