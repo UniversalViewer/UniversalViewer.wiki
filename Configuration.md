@@ -1,4 +1,4 @@
-The UV has a configuration editor on the demo site: http://universalviewer.azurewebsites.net (scroll to the bottom of the page). This is part of the [examples](https://github.com/UniversalViewer/examples) repository.
+The UV has a configuration editor on the demo site: http://universalviewer.io/examples (scroll to the bottom of the page). This is part of the [examples](https://github.com/UniversalViewer/examples) repository.
 
 This editor allows you to change any configurable aspect of the UV, such as the visibility of panels or the text strings used in the language files.
 
