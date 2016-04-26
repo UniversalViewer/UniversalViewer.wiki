@@ -34,4 +34,4 @@ The `/dist` directory should have been replaced with a new build. Resolve any re
 
     git push origin dev
 
-Then download bltesters.azurewebsites.net/uv-m.m.p.zip
+Then download http://bltesters.azurewebsites.net/uv-m.m.p.zip
