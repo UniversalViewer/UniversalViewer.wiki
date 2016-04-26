@@ -1,4 +1,6 @@
-In your fork (British Library used as example):
+This uses the British Library's fork as an example. Replace `bltesters` with `master`, `gh-pages`, or whatever branch you are using to contain your examples. The BL have an azure website set up to preview their changes watching the `bltesters` branch, but it's also possible to host your examples on github pages (this is how http://universalviewer.io/examples works).
+
+In your fork:
 
     git fetch upstream
 
