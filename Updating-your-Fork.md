@@ -15,7 +15,7 @@ This will happen if you are using your own custom examples submodule and is noth
 
     git status
 
-The `/dist` directory should have been replaced with a new build. Resolve any remaining conflicts manually.
+There should now be no other conflicts.
 
     cd examples
 
