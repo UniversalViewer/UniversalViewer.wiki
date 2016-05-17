@@ -9,7 +9,7 @@ In your fork:
     git merge upstream/dev
 
 At this point you might see a `Warning: Failed to merge submodule examples (commits not present)` message.
-This will happen if you are using your own custom examples submodule and is nothing to worry about. You may also get conflicts in the `bower.json` if you are using custom themes or if the build version has changed, you may also need to check `package.json`, `src/_Version.ts`, and `src/lib/embed.js` for build version conflicts. If your version of the UV is ahead/behind of the upstream and builds have been done, the contents of the `/dist` directory will conflict. This will overwrite the `/dist` directory and therefore the conflicts within it.
+This will happen if you are using your own custom examples submodule and is nothing to worry about. You may also get conflicts in the `bower.json` if you are using custom themes or if the build version has changed, you may also need to check `package.json`, `src/_Version.ts`, and `src/lib/embed.js` for build version conflicts. If your build version of the UV is ahead/behind of upstream, the contents of the `/dist` directory will conflict. The following steps will overwrite the `/dist` directory and therefore the conflicts within it.
 It may be necessary to sync your bower and npm libraries. Run:
 
     npm install
