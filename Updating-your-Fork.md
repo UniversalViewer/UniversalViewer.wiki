@@ -1,4 +1,4 @@
-This uses the British Library's fork as an example. Replace `bltesters` with `master`, `gh-pages`, or whatever branch you are using to contain your examples. The BL have an azure website set up to preview their changes watching the `bltesters` branch, but it's also possible to host your examples on github pages (this is how http://universalviewer.io/examples works). See [this guide](https://github.com/UniversalViewer/universalviewer/wiki/Forking#changing-the-examples-submodule-to-your-own-fork) for how to change the examples sub repository to your own custom one.
+This uses the British Library's fork as an example. Replace `bltesters` with `master`, `gh-pages`, or whatever branch you are using to contain your examples. The BL have an azure website set up to preview their changes watching the `bltesters` branch, but it's also possible to host your examples on github pages (this is how http://universalviewer.io/examples works). See ['forking'](https://github.com/UniversalViewer/universalviewer/wiki/Forking#changing-the-examples-submodule-to-your-own-fork) for how to change the examples sub repository to your own custom one.
 
 In your fork:
 
