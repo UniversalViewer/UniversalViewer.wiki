@@ -98,7 +98,7 @@ The default language. This can be a comma separate list of [supported](https://g
 
 Here we see the order of precendence (en-GB, then cy-GB), and the label to use in the UV (English, Welsh).
 
-Setting data-locale="en-GB:English" on the embedding div, and limitLocales: true in the root config options will limit the UV to the en-GB:English locale.
+Setting `data-locale="en-GB:English"` on the embedding div, and `limitLocales: true` in the root config options will limit the UV to the 'en-GB:English' locale.
 
 ###data-manifestindex
 
