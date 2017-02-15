@@ -19,6 +19,6 @@ When ready to do a release:
 6. `git add -A`
 7. `git commit -m "chore(release): vm.m.p"`
 8. `git push origin master`
-9. `create release on github`
+9. `create release on github`, copy CHANGELOG.md into release notes.
 10. `npm publish`
 
