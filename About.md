@@ -1,4 +1,4 @@
-The UV started life in 2012 as the [Wellcome Player](https://github.com/wellcomelibrary/player), developed by [Digirati](http://digirati.com/iiif) for the Wellcome Library's digitisation programme alongside their [Digital Delivery System](http://www.ariadne.ac.uk/issue71/henshaw-kiley).
+The UV started life in 2012 as the [Wellcome Player](https://github.com/wellcomelibrary/player), developed by [Digirati](http://digirati.com/) for the Wellcome Library's digitisation programme alongside their [Digital Delivery System](http://www.ariadne.ac.uk/issue71/henshaw-kiley).
 
 In a pattern repeated many times across Cultural Heritage institutions, the Player used a [custom package format](http://player.digirati.co.uk/data-model.html) that supported OpenSeadragon DZI, mp3, mp4, and PDF assets.
 
