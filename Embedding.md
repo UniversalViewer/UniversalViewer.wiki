@@ -9,7 +9,7 @@ When clicking on the UV's embed button in the footer you will see a dialogue sim
 
 This consists of a div with the following available data- attributes:
 
-###data-canvasindex
+### data-canvasindex
 
 **Type**: number
 
