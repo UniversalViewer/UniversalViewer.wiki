@@ -142,7 +142,7 @@ Specifies the initial image rotation. Accepts values of 0, 90, 180, 270.
 
 The initial sequence within the IIIF manifest to display.
 
-### data-zoom
+### data-xywh
 
 **Type**: string
 
@@ -150,7 +150,7 @@ The initial sequence within the IIIF manifest to display.
 
 _Specific to the [OpenSeadragon extension](https://github.com/UniversalViewer/universalviewer/tree/master/src/extensions/uv-seadragon-extension)_
 
-Specifies the initial image zoom bounding box e.g. 0.2082,0.3902,0.5879,0.4619
+Specifies the initial image zoom region e.g. xywh=-391,0,4780,2999
 
 ...
 
