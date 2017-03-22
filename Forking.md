@@ -1,6 +1,6 @@
 https://help.github.com/articles/fork-a-repo/
 
-##Changing the examples submodule to your own fork
+## Changing the examples submodule to your own fork
 
 In the universalviewer repository:
 
