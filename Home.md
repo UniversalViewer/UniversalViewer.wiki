@@ -1,3 +1,5 @@
+Please note that these docs are out of date as of publishing v3 beta to master. Please use the slack or google group to ask questions until they are updated :-)
+
 * [About](https://github.com/UniversalViewer/universalviewer/wiki/About)
 * [Services](https://github.com/UniversalViewer/universalviewer/wiki/Services)
 * [Embedding](https://github.com/UniversalViewer/universalviewer/wiki/Embedding)
