@@ -21,7 +21,7 @@ module.exports = {
                 '@webcomponents/webcomponentsjs/webcomponents-bundle.js',
                 '@edsilv/my-el/dist/my-el.js'
             ],
-            dest: config.directories.uvAMIExtension + '/lib'
+            dest: config.directories.uvSeadragonExtension + '/lib'
         }
     }
 }
