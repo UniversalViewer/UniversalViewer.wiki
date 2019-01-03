@@ -41,5 +41,5 @@ define(function() {
 Instantiate:
 
 ```
-this.$amicomponent = $('<my-el name="ed"></my-el>');
+this.$myel = $('<my-el name="ed"></my-el>');
 ```
