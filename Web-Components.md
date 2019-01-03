@@ -13,7 +13,6 @@ var config = new c();
 module.exports = {
     sync: {
         dependencies: {
-            // all files that need to be copied from /node_modules to /src/extensions/uv-ami-extension/lib post npm install
             cwd: config.directories.npm,
             expand: true,
             flatten: true,
