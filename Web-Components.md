@@ -4,7 +4,7 @@ Example: https://github.com/edsilv/polymer-test
 
 `npm install @webcomponents/webcomponentsjs @edsilv/my-el --save`
 
-UV extension `config.js`:
+UV OpenSeadragon extension `config.js`:
 
 ```
 var c = require('../../../config');
