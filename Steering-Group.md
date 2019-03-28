@@ -17,7 +17,20 @@ INTRO
 
 ## 2. Terms of Reference
 
-## 3. 
+## 3. Meeting Schedule 2019
+
+A group call is held every third Thursday of the month at 14:00 UTC (currently a Skype hosted by NLW - link provided on Slack channel)
+
+* Thursday 18/04/2019
+* Thursday 16/05/2019
+* Thursday 20/06/2019
+* Thursday 18/07/2019
+* Thursday 15/08/2019
+* Thursday 19/09/2019
+* Thursday 17/10/2019
+* Thursday 21/11/2019
+* Thursday 19/12/2019
+
 
 https://github.com/UniversalViewer/universalviewer/projects/3
 
