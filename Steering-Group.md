@@ -17,6 +17,8 @@ INTRO
 
 ## 2. Terms of Reference
 
+Decisions discussed, minuted are given a window of opportunity for feedback from all stakeholders/community call (eg week/month) before final decisions are made.
+
 ## 3. Meeting Schedule 2019
 
 A group call is held every third Thursday of the month at 14:00 UTC (currently a Skype hosted by NLW - link provided on Slack channel)
