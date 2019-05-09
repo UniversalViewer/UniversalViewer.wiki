@@ -1,8 +1,10 @@
 # The Universal Viewer Steering Group
 
-INTRO
+The role of the Steering Group is to provide a unified strategic direction and resilience to the UV Community and to allocate Open Collective funds as appropriate.
 
 ## 1. Membership
+
+Membership is currently restricted to those representatives of institutions contributing to the Open Collective UV fund.
 
 * Sara Weale ([National Library of Wales](https://www.llyfrgell.cymru/))
 * Dylan Jones ([National Library of Wales](https://www.llyfrgell.cymru/))
@@ -15,11 +17,18 @@ INTRO
 * Peter Cornwell ([Data Futures](https://data-futures.org/))
 * Dan Granville ([Data Futures](https://data-futures.org/))
 
-## 2. Terms of Reference
+## 2. Responsibilities
+
+The groups responsibilities include:
+* setting priorities for the allocation of the Open Collective funds received
+* discussing development requests received through user stories
+* discussing developments resulting from projects funded outside of the OC
+
+## 3. Procedures
 
 Decisions discussed, minuted are given a window of opportunity for feedback from all stakeholders/community call (eg week/month) before final decisions are made.
 
-## 3. Meeting Schedule 2019
+## 4. Meeting Schedule 2019
 
 A group call is held every third Thursday of the month at 14:00 UTC (currently a Skype hosted by NLW - link provided on Slack channel)
 
