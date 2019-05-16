@@ -1,6 +1,6 @@
 # The Universal Viewer Steering Group
 
-The role of the Steering Group is to provide a unified strategic direction and resilience to the UV Community and to allocate Open Collective funds as appropriate.
+The role of the Steering Group is to provide a unified strategic direction and sustainability to the UV Community and to allocate Open Collective funds as appropriate.
 
 ## 1. Membership
 
