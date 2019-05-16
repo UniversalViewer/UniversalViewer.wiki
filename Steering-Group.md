@@ -32,7 +32,20 @@ The groups responsibilities include:
 
 Decisions discussed, minuted are given a window of opportunity for feedback from all stakeholders/community call (eg week/month) before final decisions are made.
 
-## 4. Meeting Schedule 2019
+##4. Goals
+
+QUARTERLY GOALS Q2:
+* Gather information for creation of Value Proposition
+* Gather information for creation of Roadmap
+* Fixing the tree 
+
+QUARTERLY GOALS Q3:
+* Creation of Value Proposition
+* Creation of Roadmap
+* Documentation - review of existing docs
+
+
+## 5. Meeting Schedule 2019
 
 A group call is held every third Thursday of the month at 14:00 UTC (currently a Skype hosted by NLW - link provided on Slack channel)
 
