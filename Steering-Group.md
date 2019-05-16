@@ -20,6 +20,8 @@ Membership is currently restricted to those representatives of institutions cont
 ## 2. Responsibilities
 
 The groups responsibilities include:
+* develop value proposition and roadmap for Universal Viewer development
+* ensure sustainability to allow shared ownership and diversity
 * setting priorities for the allocation of the Open Collective funds received
 * discussing development requests received through user stories
 * discussing developments resulting from projects funded outside of the OC
