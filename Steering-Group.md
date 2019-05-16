@@ -22,7 +22,7 @@ Membership is currently restricted to those representatives of institutions cont
 ## 2. Responsibilities
 
 The groups responsibilities include:
-* develop value proposition and roadmap for Universal Viewer development
+* develop value proposition and a formal inter-institutional roadmap for Universal Viewer development
 * ensure sustainability to allow shared ownership and diversity
 * setting priorities for the allocation of the Open Collective funds received
 * discussing development requests received through user stories
