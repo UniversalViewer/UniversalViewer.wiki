@@ -1,5 +1,6 @@
 (proposal)
 
+```
 Load IIIF resource
 
     It's a manifest
@@ -63,3 +64,4 @@ Load IIIF resource
                 Finished recursion and no manifests were found
 
                     Throw error
+```
