@@ -1,0 +1,1 @@
+The tree is a bit like a hybrid between a file explorer and a regular tree menu. Like a file explorer it only shows one level of child "folders" (collections) per parent collection. However, when it loads a collection that contains manifests (not just other collections) it will expand those manifests in place like a tree menu.
