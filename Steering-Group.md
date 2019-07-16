@@ -48,15 +48,15 @@ QUARTERLY GOALS Q3:
 
 A group call is held every third Thursday of the month at 14:00 UTC (currently a Skype hosted by NLW - link provided on Slack channel)
 
-* Thursday 18/04/2019
-* Thursday 16/05/2019
-* Thursday 20/06/2019
-* Thursday 18/07/2019
-* Thursday 15/08/2019
-* Thursday 19/09/2019
-* Thursday 17/10/2019
-* Thursday 21/11/2019
-* Thursday 19/12/2019
+* Thursday 18 April 2019
+* Thursday 16 May 2019
+* Thursday 20 June 2019
+* Thursday 25 July 2019 (changed from 18/07/2019)
+* Thursday 15 August 2019
+* Thursday 19 September 2019
+* Thursday 17 October 2019
+* Thursday 21 November 2019
+* Thursday 19 December 2019
 
 
 https://github.com/UniversalViewer/universalviewer/projects/3
