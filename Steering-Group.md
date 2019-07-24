@@ -48,6 +48,7 @@ QUARTERLY GOALS Q3:
 
 ### 2019
 #### Q3 (Jul-Sept)
+* [Community Sprint #1](https://github.com/UniversalViewer/universalviewer/projects/6)
 #### Q4 (Oct-Dec)
 
 ### 2020
