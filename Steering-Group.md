@@ -34,15 +34,14 @@ Decisions discussed, minuted are given a window of opportunity for feedback from
 
 ## 4. Goals
 
-QUARTERLY GOALS Q2:
-* Gather information for creation of Value Proposition
-* Gather information for creation of Roadmap
+QUARTERLY GOALS Q3 2019 (Jul-Sept):
 * Fixing the tree 
-
-QUARTERLY GOALS Q3:
 * Creation of Value Proposition
 * Creation of Roadmap
 * Documentation - review of existing docs
+
+QUARTERLY GOALS Q4 2019 (Oct-Nov):
+* 
 
 ## 5. UV Roadmap
 
