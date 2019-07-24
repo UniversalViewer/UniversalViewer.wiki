@@ -32,7 +32,7 @@ The groups responsibilities include:
 
 Decisions discussed, minuted are given a window of opportunity for feedback from all stakeholders/community call (eg week/month) before final decisions are made.
 
-##4. Goals
+## 4. Goals
 
 QUARTERLY GOALS Q2:
 * Gather information for creation of Value Proposition
@@ -46,6 +46,16 @@ QUARTERLY GOALS Q3:
 
 ## 5. UV Roadmap
 
+### 2019
+#### Q3 (Jul-Sept)
+#### Q4 (Oct-Dec)
+
+### 2020
+* NLW - integrate UV with AtoM ([www.accesstomemory.org](https://www.accesstomemory.org)) as part of the Archives Catalogue development work ([archives.library.wales](https://archives.library.wales))
+#### Q1 (Jan-Mar)
+#### Q2 (Apr-Jun)
+#### Q3 (Jul-Sept)
+#### Q4 (Oct-Dec)
 
 
 ## 6. Meeting Schedule 2019
