@@ -72,6 +72,3 @@ A group call is held every third Thursday of the month at 14:00 UTC (currently a
 * Thursday 21 November 2019
 * Thursday 19 December 2019
 
-
-https://github.com/UniversalViewer/universalviewer/projects/3
-
