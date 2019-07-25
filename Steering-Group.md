@@ -16,8 +16,6 @@ Membership is currently restricted to those representatives of institutions cont
 * Gill Hamilton ([National Library of Scotland](https://www.nls.uk/))
 * Demian Katz ([Falvey Memorial Library, Villanova University](https://library.villanova.edu/))
 * Geoff Scholl ([Falvey Memorial Library, Villanova University](https://library.villanova.edu/))
-* Peter Cornwell ([Data Futures](https://data-futures.org/))
-* Dan Granville ([Data Futures](https://data-futures.org/))
 
 ## 2. Responsibilities
 
