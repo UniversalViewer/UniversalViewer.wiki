@@ -30,18 +30,7 @@ The groups responsibilities include:
 
 Decisions discussed, minuted are given a window of opportunity for feedback from all stakeholders/community call (eg week/month) before final decisions are made.
 
-## 4. Goals
-
-QUARTERLY GOALS Q3 2019 (Jul-Sept):
-* Fixing the tree 
-* Creation of Value Proposition
-* Creation of Roadmap
-* Documentation - review of existing docs
-
-QUARTERLY GOALS Q4 2019 (Oct-Nov):
-* 
-
-## 5. UV Roadmap
+## 4. 5. UV Roadmap
 
 ### 2019
 #### Q3 (Jul-Sept)
