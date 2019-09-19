@@ -30,7 +30,7 @@ The groups responsibilities include:
 
 Decisions discussed, minuted are given a window of opportunity for feedback from all stakeholders/community call (eg week/month) before final decisions are made.
 
-## 4. 5. UV Roadmap
+## 4. UV Roadmap
 
 ### 2019
 #### Q3 (Jul-Sept)
@@ -45,7 +45,7 @@ Decisions discussed, minuted are given a window of opportunity for feedback from
 #### Q4 (Oct-Dec)
 
 
-## 6. Meeting Schedule 2019
+## 5. Meeting Schedule 2019
 
 A group call is held every third Thursday of the month at 14:00 UTC (currently a Skype hosted by NLW - link provided on Slack channel)
 
