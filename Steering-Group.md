@@ -12,10 +12,12 @@ Membership is currently restricted to those representatives of institutions cont
 * Dylan Jones ([National Library of Wales](https://www.llyfrgell.cymru/))
 * Ed Silverton ([Mnemoscene](http://mnemoscene.io/))
 * Tom Crane ([Digirati](https://digirati.com/))
-* Tony Stuart ([National Library of Scotland](https://www.nls.uk/))
-* Gill Hamilton ([National Library of Scotland](https://www.nls.uk/))
 * Demian Katz ([Falvey Memorial Library, Villanova University](https://library.villanova.edu/))
 * Geoff Scholl ([Falvey Memorial Library, Villanova University](https://library.villanova.edu/))
+* Tony Stuart ([National Library of Scotland](https://www.nls.uk/))
+* Gill Hamilton ([National Library of Scotland](https://www.nls.uk/))
+* Doug Boyer  ([Morphosource](https://www.morphosource.org/))
+* Julie Winchester ([Morphosource](https://www.morphosource.org/))
 
 ## 2. Responsibilities
 
