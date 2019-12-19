@@ -44,7 +44,8 @@ Decisions discussed, minuted are given a window of opportunity for feedback from
 * NLW - integrate UV with AtoM ([www.accesstomemory.org](https://www.accesstomemory.org)) as part of the Archives Catalogue development work ([archives.library.wales](https://archives.library.wales))
 #### Q1 (Jan-Mar)
 * Final value proposition document
-* Release v3 of UV, v3.x with Webpack.
+* Release v3 of UV, v3.x with Webpack
+* Create simple glitch.com starter app
 * Community Sprint #3 (config editor and docs)
 #### Q2 (Apr-Jun)
 * Transcriptions work completed (see #text channel on UV slack)
