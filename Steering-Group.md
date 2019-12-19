@@ -38,11 +38,14 @@ Decisions discussed, minuted are given a window of opportunity for feedback from
 #### Q3 (Jul-Sept)
 * [Community Sprint #1](https://github.com/UniversalViewer/universalviewer/projects/6)
 #### Q4 (Oct-Dec)
+* [Community Sprint #2](https://github.com/UniversalViewer/universalviewer/projects/7)
 
 ### 2020
 * NLW - integrate UV with AtoM ([www.accesstomemory.org](https://www.accesstomemory.org)) as part of the Archives Catalogue development work ([archives.library.wales](https://archives.library.wales))
 #### Q1 (Jan-Mar)
+* Community Sprint #3 (config editor and docs)
 #### Q2 (Apr-Jun)
+* Transcriptions work completed (see #text channel on UV slack)
 #### Q3 (Jul-Sept)
 #### Q4 (Oct-Dec)
 
