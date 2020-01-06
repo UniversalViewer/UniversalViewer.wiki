@@ -34,12 +34,6 @@ Decisions discussed, minuted are given a window of opportunity for feedback from
 
 ## 4. UV Roadmap
 
-### 2019
-#### Q3 (Jul-Sept)
-* [Community Sprint #1](https://github.com/UniversalViewer/universalviewer/projects/6)
-#### Q4 (Oct-Dec)
-* [Community Sprint #2](https://github.com/UniversalViewer/universalviewer/projects/7)
-
 ### 2020
 * NLW - integrate UV with AtoM ([www.accesstomemory.org](https://www.accesstomemory.org)) as part of the Archives Catalogue development work ([archives.library.wales](https://archives.library.wales))
 #### Q1 (Jan-Mar)
@@ -53,17 +47,20 @@ Decisions discussed, minuted are given a window of opportunity for feedback from
 #### Q4 (Oct-Dec)
 
 
-## 5. Meeting Schedule 2019
+## 5. Meeting Schedule 2020
 
 A group call is held every third Thursday of the month at 14:00 UTC (currently a Skype hosted by NLW - link provided on Slack channel)
 
-* Thursday 18 April 2019
-* Thursday 16 May 2019
-* Thursday 20 June 2019
-* Thursday 25 July 2019 (changed from 18/07/2019)
-* Thursday 15 August 2019
-* Thursday 19 September 2019
-* Thursday 17 October 2019
-* Thursday 21 November 2019
-* Thursday 19 December 2019
+* Thursday 16 January 2020
+* Thursday 20 February 2020
+* Thursday 19 March 2020
+* Thursday 16 April 2020
+* Thursday 21 May 2020
+* Thursday 18 June 2020
+* Thursday 16 July 2020
+* Thursday 20 August 2020
+* Thursday 17 September 2020
+* Thursday 15 October 2020
+* Thursday 19 November 2020
+* Thursday 17 December 2020
 
