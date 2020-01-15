@@ -4,7 +4,7 @@ The role of the Steering Group is to provide a unified strategic direction and s
 
 ## 1. Membership
 
-Membership is currently restricted to those representatives of institutions contributing to the Open Collective UV fund but welcomes new members at all times. If you would like to be a member of the Steering Group please contact Sara Weale, Head of Web Design and Developement at The National Library of Wales [webmaster@llyfrgell.cymru](mailto:webmaster@llyfrgell.cymru).
+Membership is currently restricted to those representatives of institutions contributing to the Open Collective UV fund but welcomes new members at all times. If you would like to be a member of the Steering Group please contact Sara Weale, Head of Web Design and Development at The National Library of Wales [webmaster@llyfrgell.cymru](mailto:webmaster@llyfrgell.cymru).
 
 ### Current Members:
 
