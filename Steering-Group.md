@@ -49,7 +49,7 @@ Decisions discussed, minuted are given a window of opportunity for feedback from
 
 ## 5. Meeting Schedule 2020
 
-A group call is held every third Thursday of the month at 14:00 UTC (currently a Skype hosted by NLW - link provided on Slack channel)
+A group call is held every third Thursday of the month at 15:00 UTC (currently a Skype hosted by NLW - link provided on Slack channel)
 
 * Thursday 16 January 2020
 * Thursday 20 February 2020
