@@ -1,4 +1,6 @@
-v4 is currently in development on the #webpack branch.
+v4 is currently in development on the `#webpack` branch.
+
+See [uv-hello-world@next](https://github.com/UniversalViewer/uv-hello-world/tree/next) for an example.
 
 When moving from v3 to v4 please do the following:
 
