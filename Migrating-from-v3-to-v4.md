@@ -1,6 +1,6 @@
 v4 is currently in development on the `#webpack` branch.
 
-See [uv-hello-world@next](https://github.com/UniversalViewer/uv-hello-world/tree/next) for an example.
+See [uv-examples](https://github.com/UniversalViewer/uv-examples)
 
 When moving from v3 to v4 please do the following:
 
