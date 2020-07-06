@@ -1,4 +1,4 @@
-v4 is currently in development on the `#webpack` branch.
+v4 is currently in development on the `#v4` branch.
 
 See [uv-examples](https://github.com/UniversalViewer/uv-examples)
 
