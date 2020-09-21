@@ -1,5 +1,3 @@
-# Accessibility Statement for the Universal Viewer
-
 The Universal Viewer (UV) Steering Group is committed to making the UV accessible to people of all levels of ability. The following statement summarises where we currently are in relation to the World Wide Web Consortium’s Web Content Accessibility Guidelines (WCAG) 2.1, and outlines where we’d like to get to.
 
 ## Using this web application
