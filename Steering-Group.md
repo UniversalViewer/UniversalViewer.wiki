@@ -49,20 +49,20 @@ Decisions discussed, minuted are given a window of opportunity for feedback from
 #### Q4 (Oct-Dec)
 
 
-## 5. Meeting Schedule 2020
+## 5. Meeting Schedule 2021
 
 A group call is held every third Thursday of the month at 15:00 UTC (currently a Skype hosted by NLW - link provided on Slack channel)
 
-* Thursday 16 January 2020
-* Thursday 20 February 2020
-* Thursday 19 March 2020
-* Thursday 16 April 2020
-* Thursday 21 May 2020
-* Thursday 18 June 2020
-* Thursday 16 July 2020
-* Thursday 20 August 2020
-* Thursday 17 September 2020
-* Thursday 15 October 2020
-* Thursday 19 November 2020
-* Thursday 17 December 2020
+* Thursday 21 January 2021
+* Thursday 18 February 2021
+* Thursday 18 March 2021
+* Thursday 15 April 2021
+* Thursday 20 May 2021
+* Thursday 17 June 2021
+* Thursday 15 July 2021
+* Thursday 19 August 2021
+* Thursday 16 September 2021
+* Thursday 21 October 2021
+* Thursday 18 November 2021
+* Thursday 16 December 2021
 
