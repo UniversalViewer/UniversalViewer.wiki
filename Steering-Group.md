@@ -20,7 +20,7 @@ Membership is currently restricted to those representatives of institutions cont
 * Gill Hamilton ([National Library of Scotland](https://www.nls.uk/))
 * Doug Boyer  ([Morphosource](https://www.morphosource.org/))
 * Julie Winchester ([Morphosource](https://www.morphosource.org/))
-*  ([The British Library](https://www.bl.uk/))
+* Paul Clements ([The British Library](https://www.bl.uk/))
 
 ## 2. Responsibilities
 
