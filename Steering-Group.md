@@ -21,6 +21,8 @@ Membership is currently restricted to those representatives of institutions cont
 * Doug Boyer  ([Morphosource](https://www.morphosource.org/))
 * Julie Winchester ([Morphosource](https://www.morphosource.org/))
 * Paul Clements ([The British Library](https://www.bl.uk/))
+* Joshua Gomez ([UCLA](https://www.ucla.edu/))
+* Dawn Childress ([UCLA](https://www.ucla.edu/))
 
 ## 2. Responsibilities
 
@@ -35,25 +37,10 @@ The groups responsibilities include:
 
 Decisions discussed, minuted are given a window of opportunity for feedback from all stakeholders/community call (eg week/month) before final decisions are made.
 
-## 4. UV Roadmap
-
-### 2021
-* NLW - integrate UV with AtoM ([www.accesstomemory.org](https://www.accesstomemory.org)) as part of the Archives Catalogue development work ([archives.library.wales](https://archives.library.wales))
-#### Q1 (Jan-Mar)
-#### Q2 (Apr-Jun)
-#### Q3 (Jul-Sept)
-#### Q4 (Oct-Dec)
-
-
-## 5. Meeting Schedule 2021
+## 4. Meeting Schedule 2021
 
 A group call is held every third Thursday of the month at 15:00 UTC (currently a Skype hosted by NLW - link provided on Slack channel)
 
-* Thursday 21 January 2021
-* Thursday 18 February 2021
-* Thursday 18 March 2021
-* Thursday 15 April 2021
-* Thursday 20 May 2021
 * Thursday 17 June 2021
 * Thursday 15 July 2021
 * Thursday 19 August 2021
