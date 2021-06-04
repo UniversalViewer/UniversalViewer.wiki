@@ -21,6 +21,7 @@ Membership is currently restricted to those representatives of institutions cont
 * Doug Boyer  ([Morphosource](https://www.morphosource.org/))
 * Julie Winchester ([Morphosource](https://www.morphosource.org/))
 * Paul Clements ([The British Library](https://www.bl.uk/))
+* Andrew Wilson ([University of St Andrews](https://www.st-andrews.ac.uk/))
 * Joshua Gomez ([UCLA](https://www.ucla.edu/))
 * Dawn Childress ([UCLA](https://www.ucla.edu/))
 
