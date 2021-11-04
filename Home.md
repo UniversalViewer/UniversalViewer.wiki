@@ -4,4 +4,4 @@ Please note that these docs are out of date as of publishing v3 beta to master. 
 * [Services](https://github.com/UniversalViewer/universalviewer/wiki/Services)
 * [Embedding](https://github.com/UniversalViewer/universalviewer/wiki/Embedding)
 * [Tutorials](https://github.com/UniversalViewer/universalviewer/wiki/Tutorials)
-* [Examples of Use](https://github.com/UniversalViewer/universalviewer/wiki/Examples-of-Use)
+* [Examples of Use](https://github.com/UniversalViewer/universalviewer/wiki/V4-Examples)
