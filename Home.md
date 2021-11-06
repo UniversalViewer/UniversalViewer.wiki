@@ -2,5 +2,4 @@ Please note that these docs are out of date as of publishing v3 beta to master. 
 
 * [About](https://github.com/UniversalViewer/universalviewer/wiki/About)
 * [Steering Group](https://github.com/UniversalViewer/universalviewer/wiki/Steering-Group)
-* [Services](https://github.com/UniversalViewer/universalviewer/wiki/Services)
 * [Examples of Use](https://github.com/UniversalViewer/universalviewer/wiki/V4-Examples)
