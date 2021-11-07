@@ -2,15 +2,15 @@
 
 # Cd into Av component folder
 
-  cd ./iiif-av-component
+`cd ./iiif-av-component`
 
-  npm link
+`npm link`
 
-  npm run build
+`npm run build`
 
-  cd ../universalviewer
+`cd ../universalviewer`
 
-  npm link @iiif/iiif-av-component
+`npm link @iiif/iiif-av-component`
 
 ### Cannot read properties of undefined (reading 'substr')
 
