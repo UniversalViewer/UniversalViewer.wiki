@@ -2,4 +2,5 @@
 * [Community Call](https://github.com/UniversalViewer/universalviewer/wiki/Community-Call)
 * [Steering Group](https://github.com/UniversalViewer/universalviewer/wiki/Steering-Group)
 * [Examples of Use](https://github.com/UniversalViewer/universalviewer/wiki/V4-Examples)
+* [Gotchas, Tips and Tricks](https://github.com/UniversalViewer/universalviewer/wiki/Gotchas,-Tips,-and-Tricks)
 * [Accessibility Statement](https://github.com/UniversalViewer/universalviewer/wiki/Accessibility-Statement-for-the-Universal-Viewer)
