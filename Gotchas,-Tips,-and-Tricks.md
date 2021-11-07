@@ -1,7 +1,16 @@
 ### Use npm link to test components
 
-https://gist.github.com/stephenwf/3b177abdbcc42dc8b5e85cb1f137aa45
+# Cd into Av component folder
 
+  cd ./iiif-av-component
+
+  npm link
+
+  npm run build
+
+  cd ../universalviewer
+
+  npm link @iiif/iiif-av-component
 
 ### Cannot read properties of undefined (reading 'substr')
 
