@@ -1,6 +1,6 @@
 The UV started life in 2012 as the [Wellcome Player](https://github.com/wellcomelibrary/player), developed by [Digirati](http://digirati.com/) for the Wellcome Library's digitisation programme alongside their [Digital Delivery System](http://www.ariadne.ac.uk/issue71/henshaw-kiley).
 
-The UV has since become a community-developed platform following the establishment of a [Steering Group](https://github.com/UniversalViewer/universalviewer/wiki/Steering-Group) by [Mnemoscene's](https://mnemoscene.io) Ed Silverton and Sophie Dixon.
+The UV has since become a community-developed platform following the establishment of a [Steering Group](https://github.com/UniversalViewer/universalviewer/wiki/Steering-Group) by [Mnemoscene](https://mnemoscene.io).
 
 <!--
 In a pattern repeated many times across Cultural Heritage institutions, the Player used a [custom package format](http://player.digirati.co.uk/data-model.html) that supported OpenSeadragon DZI, mp3, mp4, and PDF assets.
