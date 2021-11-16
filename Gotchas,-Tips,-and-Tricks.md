@@ -1,6 +1,6 @@
 ### Use npm link to test components
 
-# Cd into Av component folder
+Cd into Av component folder
 
 `cd ./iiif-av-component`
 
