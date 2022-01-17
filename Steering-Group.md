@@ -38,15 +38,20 @@ The groups responsibilities include:
 
 Decisions discussed, minuted are given a window of opportunity for feedback from all stakeholders/community call (eg week/month) before final decisions are made.
 
-## 4. Meeting Schedule 2021
+## 4. Meeting Schedule 2022
 
-A group call is held every third Thursday of the month at 15:00 UTC (currently a Skype hosted by NLW - link provided on Slack channel)
+A group call is held every **third WEDNESDAY** of the month at **16:00 GMT/BST / 11:00 EST** (currently a Skype hosted by NLW - link provided on Slack channel)
 
-* Thursday 17 June 2021
-* Thursday 15 July 2021
-* Thursday 19 August 2021
-* Thursday 16 September 2021
-* Thursday 21 October 2021
-* Thursday 18 November 2021
-* Thursday 16 December 2021
+* Wednesday 19 January 2022
+* Wednesday 16 February 2022
+* Wednesday 16 March 2022
+* Wednesday 20 April 2022
+* Wednesday 18 May 2022
+* Wednesday 15 June 2022
+* Wednesday 20 July 2022
+* Wednesday 17 August 2022
+* Wednesday 21 September 2022
+* Wednesday 19 October 2022
+* Wednesday 16 November 2022
+* Wednesday 21 December 2022
 
