@@ -11,7 +11,7 @@ Membership is currently restricted to those representatives of institutions cont
 ### Current Members:
 
 * Sara Weale ([National Library of Wales](https://www.llyfrgell.cymru/))
-* Dylan Jones ([National Library of Wales](https://www.llyfrgell.cymru/))
+* Rhian James ([National Library of Wales](https://www.llyfrgell.cymru/))
 * Ed Silverton ([Mnemoscene](http://mnemoscene.io/))
 * Tom Crane ([Digirati](https://digirati.com/))
 * Demian Katz ([Falvey Memorial Library, Villanova University](https://library.villanova.edu/))
