@@ -19,3 +19,7 @@ If you're getting an error saying `Cannot read properties of undefined (reading 
 Use this Gem to add the UV to your Rails project: https://github.com/pulibrary/pul_uv_rails
 
 For cache invalidation outside of the Rail's asset pipeline, you can symlink a checksum of the UV source. https://github.com/sul-dlss/sul-embed/pull/860
+
+### Your log-in attempt did not appear to be successful. Please try again
+
+If you're seeing this error message, you need to ensure that the server hosting your manifest has the correct CORS settings. It cannot use a wildcard (`*`) in the `Access-Control-Allow-Origin` CORS header - it must include the domain that is making the request. So if https://universalviewer.io is accessing https://myiiifmanifests.com, https://myiiifmanifests.com must include `https://universalviewer.io` in its `Access-Control-Allow-Origin` CORS response header.
