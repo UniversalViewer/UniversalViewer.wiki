@@ -12,3 +12,7 @@
 * [Google Analytics Example](https://codesandbox.io/s/sharp-chatterjee-hrg07)
 * [NextJS Example](https://codesandbox.io/s/uv-nextjs-example-uh9zi)
 * [Mahabharata Scroll Example](https://codesandbox.io/s/uv-mahabharata-scroll-example-pztzf)
+
+## Components
+
+* [Thumbnails](https://codesandbox.io/s/iiif-thumbnails-p7ipi7)
