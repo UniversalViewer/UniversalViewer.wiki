@@ -6,7 +6,7 @@
 
 * [Simple Example](https://codesandbox.io/s/uv-simple-example-s0czy)
 * [Simple Example With URLAdapter](https://codesandbox.io/s/uv-simple-example-with-url-adapter-1p175)
-* [URL Adaptor Implementation Example](https://codesandbox.io/s/uv-url-adapter-example-9d6x8)
+* [URL Adapter Implementation Example](https://codesandbox.io/s/uv-url-adapter-example-9d6x8)
 * [Config Example](https://codesandbox.io/s/uv-config-example-7kh4s)
 * [Embed Example](https://codesandbox.io/s/uv-embed-example-wyus9)
 * [Google Analytics Example](https://codesandbox.io/s/sharp-chatterjee-hrg07)
