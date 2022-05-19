@@ -4,8 +4,6 @@ The role of the Steering Group is to provide a unified strategic direction and s
 
 Working on a UV development or fixing a bug that will benefit the whole community? You may be eligible for funding. To apply please [fill in our submission form](https://docs.google.com/forms/d/e/1FAIpQLSdBvgeayFye3LzGRgvv1CM3qf9_dD5TgmWFUByQADjrMeTPdA/viewform) which will considered by the Steering Group.
 
-UV Steering Group Meeting Calendar: https://calendar.google.com/calendar/embed?src=universalviewerapp%40gmail.com&ctz=Europe%2FLondon
-
 ## 1. Membership
 
 Membership is currently restricted to those representatives of institutions contributing to the [Open Collective UV fund](https://opencollective.com/universalviewer) but welcomes new members at all times. If you would like to be a member of the Steering Group please contact Sara Weale, Head of Web Design and Development at The National Library of Wales [webmaster@llyfrgell.cymru](mailto:webmaster@llyfrgell.cymru).
@@ -40,16 +38,5 @@ Decisions discussed, minuted are given a window of opportunity for feedback from
 
 A group call is held every **third WEDNESDAY** of the month at **16:00 GMT/BST / 11:00 EST** (currently a Skype hosted by NLW - link provided on Slack channel)
 
-* Wednesday 19 January 2022
-* Wednesday 16 February 2022
-* Wednesday 16 March 2022
-* Wednesday 20 April 2022
-* Wednesday 18 May 2022
-* Wednesday 15 June 2022
-* Wednesday 20 July 2022
-* Wednesday 17 August 2022
-* Wednesday 21 September 2022
-* Wednesday 19 October 2022
-* Wednesday 16 November 2022
-* Wednesday 21 December 2022
+UV Steering Group Meeting Calendar: https://calendar.google.com/calendar/embed?src=universalviewerapp%40gmail.com&ctz=Europe%2FLondon
 
