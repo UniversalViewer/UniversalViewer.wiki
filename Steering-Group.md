@@ -4,6 +4,8 @@ The role of the Steering Group is to provide a unified strategic direction and s
 
 Working on a UV development or fixing a bug that will benefit the whole community? You may be eligible for funding. To apply please [fill in our submission form](https://docs.google.com/forms/d/e/1FAIpQLSdBvgeayFye3LzGRgvv1CM3qf9_dD5TgmWFUByQADjrMeTPdA/viewform) which will considered by the Steering Group.
 
+UV Steering Group Call Calendar: https://calendar.google.com/calendar/embed?src=universalviewerapp%40gmail.com&ctz=Europe%2FLondon
+
 ## 1. Membership
 
 Membership is currently restricted to those representatives of institutions contributing to the [Open Collective UV fund](https://opencollective.com/universalviewer) but welcomes new members at all times. If you would like to be a member of the Steering Group please contact Sara Weale, Head of Web Design and Development at The National Library of Wales [webmaster@llyfrgell.cymru](mailto:webmaster@llyfrgell.cymru).
