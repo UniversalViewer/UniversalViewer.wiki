@@ -38,5 +38,5 @@ Decisions discussed, minuted are given a window of opportunity for feedback from
 
 A group call is held every **third WEDNESDAY** of the month at **16:00 GMT/BST / 11:00 EST** (currently a Skype hosted by NLW - link provided on Slack channel)
 
-UV Steering Group Meeting Calendar: https://calendar.google.com/calendar/embed?src=universalviewerapp%40gmail.com&ctz=Europe%2FLondon
+UV Steering Group Meeting Calendar: https://calendar.google.com/calendar/u/1?cid=dW5pdmVyc2Fsdmlld2VyYXBwQGdtYWlsLmNvbQ
 
