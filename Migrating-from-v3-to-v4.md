@@ -1,6 +1,6 @@
 v4 is currently in development on the `#v4` branch.
 
-See [v4 examples](https://github.com/UniversalViewer/universalviewer/wiki/V4-Examples)
+See [v4 examples](https://github.com/UniversalViewer/universalviewer/wiki/UV-Examples)
 
 When moving from v3 to v4 please do the following:
 
