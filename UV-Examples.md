@@ -13,6 +13,7 @@
 * [NextJS Example](https://codesandbox.io/s/uv-nextjs-example-uh9zi)
 * [Mahabharata Scroll Example](https://codesandbox.io/s/uv-mahabharata-scroll-example-pztzf)
 * [Multiselection Example](https://codesandbox.io/s/uv-download-selection-example-4d8rur)
+* [Overriding Breakpoints Example](https://codesandbox.io/s/universal-viewer-custom-breakpoints-cltvl7)
 
 ## Components
 
