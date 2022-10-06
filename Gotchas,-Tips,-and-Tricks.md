@@ -4,11 +4,17 @@
 
 `npm link`
 
+`npm i`
+
 `npm run build`
 
 `cd ../universalviewer`
 
 `npm link @iiif/iiif-av-component`
+
+run `npm run build:esmodule -- --watch` in manifesto and manifold
+
+don't run `npm i` in universalviewer after linking otherwise the links break.
 
 ### Cannot read properties of undefined (reading 'substr')
 
