@@ -14,7 +14,7 @@
 
 run `npm run build:esmodule -- --watch` in manifesto and manifold
 
-don't run `npm i` in universalviewer after linking otherwise the links break.
+If you run `npm i` in universalviewer after linking the links break, so run `npm link` again.
 
 ### Cannot read properties of undefined (reading 'substr')
 
