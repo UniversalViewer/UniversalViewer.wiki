@@ -17,4 +17,4 @@
 
 ## Components
 
-* [Thumbnails](https://codesandbox.io/s/iiif-thumbnails-p7ipi7)
+* [Thumbnails](https://github.com/UniversalViewer/iiif-thumbnails)
