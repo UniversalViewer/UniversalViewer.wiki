@@ -16,6 +16,14 @@ run `npm run build:esmodule -- --watch` in manifesto and manifold
 
 If you run `npm i` in universalviewer after linking the links break, so run `npm link` again.
 
+### npm link isn't working
+
+If you're having problems with `npm link`, you can replace the `package.json` entries for `@iiif/manifold`, `manifesto.js` etc with:
+
+`"@iiif/manifold": "file:../../iiif-commons/manifold",`
+
+`"manifesto.js": "file:../../iiif-commons/manifesto",`
+
 ### Cannot read properties of undefined (reading 'substr')
 
 If you're getting an error saying `Cannot read properties of undefined (reading 'substr')` at `normaliseUrl `, it could be that your info.jsons aren't available over the network.
