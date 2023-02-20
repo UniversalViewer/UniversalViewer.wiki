@@ -24,6 +24,8 @@ If you're having problems with `npm link`, you can replace the `package.json` en
 
 `"manifesto.js": "file:../../iiif-commons/manifesto",`
 
+Note that manifold must also use the file link to manifesto. You also need to run `npm run build` on both libraries.
+
 ### Cannot read properties of undefined (reading 'substr')
 
 If you're getting an error saying `Cannot read properties of undefined (reading 'substr')` at `normaliseUrl `, it could be that your info.jsons aren't available over the network.
