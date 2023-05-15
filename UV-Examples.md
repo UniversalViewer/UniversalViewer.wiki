@@ -12,6 +12,7 @@
 * [Google Analytics Example](https://codesandbox.io/s/sharp-chatterjee-hrg07)
 * [NextJS Example](https://codesandbox.io/s/uv-nextjs-example-uh9zi)
 * [Vite Example](https://codesandbox.io/s/uv-vite-example-9ie3rh)
+* [Vite Multiple Example](https://codesandbox.io/s/uv-vite-multiple-example-sj4req)
 * [Mahabharata Scroll Example](https://codesandbox.io/s/uv-mahabharata-scroll-example-pztzf)
 * [Multiselection Example](https://codesandbox.io/s/uv-download-selection-example-4d8rur)
 * [Overriding Breakpoints Example](https://codesandbox.io/s/universal-viewer-custom-breakpoints-cltvl7)
