@@ -6,16 +6,14 @@ Working on a UV development or fixing a bug that will benefit the whole communit
 
 ## 1. Membership
 
-Membership is currently restricted to those representatives of institutions contributing to the [Open Collective UV fund](https://opencollective.com/universalviewer) but welcomes new members at all times. If you would like to be a member of the Steering Group please contact Sara Weale, Head of Web Design and Development at The National Library of Wales [webmaster@llyfrgell.cymru](mailto:webmaster@llyfrgell.cymru).
+Membership is currently restricted to those representatives of institutions contributing to the [Open Collective UV fund](https://opencollective.com/universalviewer) but welcomes new members at all times. If you would like to be a member of the Steering Group please contact the Steering Group Chair, Ed Silverton [e.silverton@gmail.com](mailto:e.silverton@gmail.com).
 
 ### Current Members:
 
 * Sara Weale ([National Library of Wales](https://www.llyfrgell.cymru/))
-* Rhian James ([National Library of Wales](https://www.llyfrgell.cymru/))
-* Ed Silverton ([Mnemoscene](http://mnemoscene.io/))
+* Ed Silverton ([Mnemoscene](http://mnemoscene.io/)) (CHAIR)
 * Tom Crane ([Digirati](https://digirati.com/))
 * Demian Katz ([Falvey Memorial Library, Villanova University](https://library.villanova.edu/))
-* Geoff Scholl ([Falvey Memorial Library, Villanova University](https://library.villanova.edu/))
 * Paul Clements ([The British Library](https://www.bl.uk/))
 * Andrew Wilson ([University of St Andrews](https://www.st-andrews.ac.uk/))
 * Joshua Gomez ([UCLA](https://www.ucla.edu/))
@@ -34,7 +32,7 @@ The groups responsibilities include:
 
 Decisions discussed, minuted are given a window of opportunity for feedback from all stakeholders/community call (eg week/month) before final decisions are made.
 
-## 4. Meeting Schedule 2022
+## 4. Meeting Schedule
 
 A group call is held every **third WEDNESDAY** of the month at **16:00 GMT/BST / 11:00 EST** (currently a Skype hosted by NLW - link provided on Slack channel)
 
