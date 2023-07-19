@@ -18,6 +18,8 @@ Membership is currently restricted to those representatives of institutions cont
 * Andrew Wilson ([University of St Andrews](https://www.st-andrews.ac.uk/))
 * Joshua Gomez ([UCLA](https://www.ucla.edu/))
 * Dawn Childress ([UCLA](https://www.ucla.edu/))
+* Trey Pendragon ([Firestone Library, Princeton University](https://library.princeton.edu/firestone/))
+* ([Microform](https://microform.digital/))
 
 ## 2. Responsibilities
 
