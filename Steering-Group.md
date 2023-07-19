@@ -15,7 +15,7 @@ Membership is currently restricted to those representatives of institutions cont
 * Tom Crane ([Digirati](https://digirati.com/))
 * Demian Katz ([Falvey Memorial Library, Villanova University](https://library.villanova.edu/))
 * Paul Clements ([The British Library](https://www.bl.uk/))
-* Andrew Wilson ([University of St Andrews](https://www.st-andrews.ac.uk/))
+* Rachel Nimmo ([University of St Andrews](https://www.st-andrews.ac.uk/))
 * Joshua Gomez ([UCLA](https://www.ucla.edu/))
 * Dawn Childress ([UCLA](https://www.ucla.edu/))
 * Trey Pendragon ([Firestone Library, Princeton University](https://library.princeton.edu/firestone/))
