@@ -20,6 +20,7 @@ Membership is currently restricted to those representatives of institutions cont
 * Dawn Childress ([UCLA](https://www.ucla.edu/))
 * Trey Pendragon ([Firestone Library, Princeton University](https://library.princeton.edu/firestone/))
 * Danny LePage ([Microform](https://microform.digital/))
+* Kim Botticelli ([Microform](https://microform.digital/))
 
 ## 2. Responsibilities
 
