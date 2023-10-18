@@ -19,8 +19,8 @@ Membership is currently restricted to those representatives of institutions cont
 * Joshua Gomez ([UCLA](https://www.ucla.edu/))
 * Dawn Childress ([UCLA](https://www.ucla.edu/))
 * Trey Pendragon ([Firestone Library, Princeton University](https://library.princeton.edu/firestone/))
-* Danny LePage ([Microform](https://microform.digital/))
-* Kim Botticelli ([Microform](https://microform.digital/))
+* Danny LePage ([British Online Archives](https://microform.digital/boa/))
+* Kim Botticelli ([British Online Archives](https://microform.digital/boa/))
 
 ## 2. Responsibilities
 
