@@ -8,6 +8,7 @@
 * [Simple Example With URLAdapter](https://codesandbox.io/s/uv-simple-example-with-url-adapter-1p175)
 * [URL Adapter Implementation Example](https://codesandbox.io/s/uv-url-adapter-example-9d6x8)
 * [Config Example](https://codesandbox.io/s/uv-config-example-7kh4s)
+* [Print Enabled Example](https://codesandbox.io/p/sandbox/goofy-resonance-zvdzjx)
 * [Embed Example](https://codesandbox.io/s/uv-embed-example-wyus9)
 * [Google Analytics Example](https://codesandbox.io/s/sharp-chatterjee-hrg07)
 * [NextJS Example](https://codesandbox.io/s/uv-nextjs-example-uh9zi)
