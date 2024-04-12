@@ -19,7 +19,7 @@
 * [Multiselection Example](https://codesandbox.io/s/uv-download-selection-example-4d8rur)
 * [Overriding Breakpoints Example](https://codesandbox.io/s/universal-viewer-custom-breakpoints-cltvl7)
 * [IIIF Content State Example](https://gist.github.com/edsilv/cfb14846495eceba1bed23ee417fb923)
-* [Get Canvases on Load](https://codesandbox.io/p/sandbox/uv-get-canvases-on-load-w4w9dg)
+* [Get Canvases on Load Example](https://codesandbox.io/p/sandbox/uv-get-canvases-on-load-w4w9dg)
 
 ## Components
 
