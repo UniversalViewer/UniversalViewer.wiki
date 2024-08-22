@@ -11,11 +11,12 @@ Membership is currently restricted to those representatives of institutions cont
 ### Current Members:
 
 * Sara Weale ([National Library of Wales](https://www.llyfrgell.cymru/))
+* Jonathan Phillips ([National Library of Wales](https://www.llyfrgell.cymru/))
 * Ed Silverton ([Mnemoscene](http://mnemoscene.io/)) (CHAIR)
 * Tom Crane ([Digirati](https://digirati.com/))
-* Demian Katz ([Falvey Memorial Library, Villanova University](https://library.villanova.edu/))
-* Paul Clements ([The British Library](https://www.bl.uk/))
-* Rachel Nimmo ([University of St Andrews](https://www.st-andrews.ac.uk/))
+* Demian Katz ([Falvey Library, Villanova University](https://library.villanova.edu/))
+* Erin Burnand ([The British Library](https://www.bl.uk/)) CHAIR
+* [University of St Andrews](https://www.st-andrews.ac.uk/))
 * Joshua Gomez ([UCLA](https://www.ucla.edu/))
 * Dawn Childress ([UCLA](https://www.ucla.edu/))
 * Trey Pendragon ([Firestone Library, Princeton University](https://library.princeton.edu/firestone/))
