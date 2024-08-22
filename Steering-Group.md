@@ -16,12 +16,13 @@ Membership is currently restricted to those representatives of institutions cont
 * Tom Crane ([Digirati](https://digirati.com/))
 * Demian Katz ([Falvey Library, Villanova University](https://library.villanova.edu/))
 * Erin Burnand ([The British Library](https://www.bl.uk/)) CHAIR
-* [University of St Andrews](https://www.st-andrews.ac.uk/))
+* ([University of St Andrews](https://www.st-andrews.ac.uk/))
 * Joshua Gomez ([UCLA](https://www.ucla.edu/))
 * Dawn Childress ([UCLA](https://www.ucla.edu/))
 * Trey Pendragon ([Firestone Library, Princeton University](https://library.princeton.edu/firestone/))
 * Danny LePage ([British Online Archives](https://britishonlinearchives.com/))
 * Kim Botticelli ([British Online Archives](https://britishonlinearchives.com/))
+* ([TIND](https://www.tind.io/))
 
 ## 2. Responsibilities
 
