@@ -1,0 +1,3 @@
+The Universal Viewer (UV) social media accounts are managed by the [Steering Group](https://github.com/UniversalViewer/universalviewer/wiki/Steering-Group) and exist to promote the work of the UV and associated communities, to share examples of best practice and to promote those who contribute to, and make best use of, the UV.
+
+Any social media posts will be made in good faith, and the [Steering Group](https://github.com/UniversalViewer/universalviewer/wiki/Steering-Group)  will consider all requests to remove posts that are reported as causing reputational damage to the community. You are welcome to report an issue to [universalviewerapp@gmail.com](mailto:universalviewerapp@gmail.com).
