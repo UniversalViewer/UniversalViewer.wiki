@@ -5,3 +5,4 @@
 * [Gotchas, Tips and Tricks](https://github.com/UniversalViewer/universalviewer/wiki/Gotchas,-Tips,-and-Tricks)
 * [Accessibility Statement](https://github.com/UniversalViewer/universalviewer/wiki/Accessibility-Statement-for-the-Universal-Viewer)
 * [Publishing UV to npm](https://github.com/UniversalViewer/universalviewer/wiki/Publishing-UV)
+* [Social Media Statement](https://github.com/UniversalViewer/universalviewer/wiki/Social-Media-Statement)
