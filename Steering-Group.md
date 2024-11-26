@@ -6,7 +6,7 @@ Working on a UV development or fixing a bug that will benefit the whole communit
 
 ## 1. Membership
 
-Membership is currently restricted to those representatives of institutions contributing to the [Open Collective UV fund](https://opencollective.com/universalviewer) but welcomes new members at all times. If you would like to be a member of the Steering Group please contact the Steering Group Chair, Erin Burnand[erin.burnand@bl.uk](mailto:erin.burnand@bl.uk).
+Membership is currently restricted to those representatives of institutions contributing to the [Open Collective UV fund](https://opencollective.com/universalviewer) but welcomes new members at all times. If you would like to be a member of the Steering Group please contact the Steering Group Chair, Erin Burnand [erin.burnand@bl.uk](mailto:erin.burnand@bl.uk).
 
 ### Current Members:
 
