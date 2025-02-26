@@ -9,7 +9,7 @@ A [community](https://groups.google.com/forum/#!forum/universalviewer) of tester
 Development of new features continues with increasing numbers of contributions from the Universal Viewer's user community.
 
 ## Find out more
-Check out the [Universal Viewer documentation](https://docs.universalviewer.io/index.html)
+Check out the [Universal Viewer documentation site](https://docs.universalviewer.io/index.html).
 
 ## The history of the Universal Viewer
 
