@@ -1,5 +1,8 @@
-# The Universal Viewer is a community-developed open source project on a mission to help you share your content with the world
+# The Universal Viewer (UV) is a community-developed open source project on a mission to help you share your content with the world
 
+The UV can also play audio and video files, display 3D files, PDFs and more. You can try it for yourself at [universalviewer.io](https://universalviewer.io/). 
+
+You can see the Universal Viewer displaying different types of content from multiple institutions on the [examples site](http://universalviewer.io/examples/).
 
 The UV started life in 2012 as the [Wellcome Player](https://github.com/wellcomelibrary/player), developed by [Digirati](http://digirati.com/) for the Wellcome Library's digitisation programme alongside their [Digital Delivery System](http://www.ariadne.ac.uk/issue71/henshaw-kiley).
 
@@ -12,7 +15,7 @@ The Player was then generously [open sourced](http://blog.wellcomelibrary.org/20
 
 Then along came [IIIF](http://iiif.io/).
 
-In 2014 Digirati were asked by the [British Library](http://bl.uk) to produce a proof of concept with the Wellcome Player consuming [IIIF manifests](http://iiif.io/api/presentation/2.0/).
+In 2014 Digirati were asked by the [British Library](https://bl.uk) to produce a proof of concept with the Wellcome Player consuming [IIIF manifests](http://iiif.io/).
 
 Shortly afterwards Digirati were engaged to produce the **Universal Viewer**, an application designed to replace multiple non-interoperable existing viewers on British Library web sites, with an initial focus on books and manuscripts.
 
@@ -38,5 +41,4 @@ A [community](https://groups.google.com/forum/#!forum/universalviewer) has grown
 
 Development of new features continues with increasing numbers of contributions from the Universal Viewer's user community, as well as major new features currently being developed for the British Library's use cases.
 
-You can see the Universal Viewer displaying different types of content from multiple institutions on the [examples site](http://universalviewer.io/examples/).
 -->
