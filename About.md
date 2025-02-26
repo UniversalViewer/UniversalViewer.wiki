@@ -4,9 +4,9 @@ The UV can also play audio and video files, display 3D files, PDFs and more. You
 
 You can see the Universal Viewer displaying different types of content from multiple institutions on the [examples site](http://universalviewer.io/examples/).
 
-A [community](https://groups.google.com/forum/#!forum/universalviewer) of testers, developers and institutional users has grown around the Universal Viewer. We're really excited to see what comes next! There is an [active Slack channel](https://docs.google.com/forms/d/e/1FAIpQLSeHLD0kng5aXvGFsNN_tJGsZMTnp08Hv2F6kdGsJRb6bT0NWw/viewform) and regular community calls.
+A [community](https://groups.google.com/forum/#!forum/universalviewer) of testers, developers and institutional users has grown around the Universal Viewer. There is an [active Slack channel](https://docs.google.com/forms/d/e/1FAIpQLSeHLD0kng5aXvGFsNN_tJGsZMTnp08Hv2F6kdGsJRb6bT0NWw/viewform) and regular community calls. We're really excited to see what comes next! 
 
-Development of new features continues with increasing numbers of contributions from the Universal Viewer's user community.
+Development of new features continues with increasing numbers of contributions from the Universal Viewer's user community. Head over to the [main Universal Viewer pages](https://github.com/UniversalViewer/universalviewer?tab=readme-ov-file#readme) to find out more.
 
 ## Find out more
 Check out the [Universal Viewer documentation site](https://docs.universalviewer.io/index.html).
@@ -39,6 +39,8 @@ Then the [National Library of Wales](https://www.llgc.org.uk/) sponsored develop
 
 * Internationalisation using http://transifex.com
 * A language toggle option
+
+The British Library supported the development of features to play sound and video files for the 'Universal Player'.
 
 <!-- The Universal Viewer has now replaced the original Wellcome Player at the Wellcome Library, where all digitised material is available as IIIF. -->
 
