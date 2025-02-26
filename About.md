@@ -1,6 +1,6 @@
 # The Universal Viewer (UV) is a community-developed open source project on a mission to help you share your content with the world
 
-The UV can also play audio and video files, display 3D files, PDFs and more. You can try it for yourself at [universalviewer.io](https://universalviewer.io/). 
+The UV software can also play audio and video files, display 3D files, PDFs and more. You can try it for yourself at [universalviewer.io](https://universalviewer.io/). 
 
 You can see the Universal Viewer displaying different types of content from multiple institutions on the [examples site](http://universalviewer.io/examples/).
 
