@@ -35,14 +35,14 @@ This project added many new features, including:
 * The configuration editor
 * Accessibility enhancements
 
-Then the [National Library of Wales](https://www.llgc.org.uk/) sponsored development of the following features:
+Then the [National Library of Wales/Llyfrgell Genedlaethol Cymru](https://www.library.wales/) sponsored development of the following features:
 
 * Internationalisation using http://transifex.com
 * A language toggle option
 
-The British Library supported the development of features to play sound and video files for the 'Universal Player'.
+The [British Library](https://www.bl.uk/) supported the development of features to play sound and video files for the 'Universal Player'.
 
 <!-- The Universal Viewer has now replaced the original Wellcome Player at the Wellcome Library, where all digitised material is available as IIIF. -->
 
-The UV has since become a community-developed platform following the establishment of a [Steering Group](https://github.com/UniversalViewer/universalviewer/wiki/Steering-Group) by [Mnemoscene](https://mnemoscene.io).
+The UV has since become a community-developed platform following the establishment of a [Steering Group](https://github.com/UniversalViewer/universalviewer/wiki/Steering-Group) by the founding members [Digirati](https://digirati.com/), [Falvey Library (Villanova University)](https://library.villanova.edu/),  [Mnemoscene](https://mnemoscene.io) and the [National Library of Wales/Llyfrgell Genedlaethol Cymru](https://www.library.wales/).
 
