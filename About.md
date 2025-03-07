@@ -13,9 +13,9 @@ Check out the [Universal Viewer documentation site](https://docs.universalviewer
 
 ## The history of the Universal Viewer
 
-The UV started life in 2012 as the [Wellcome Player](https://github.com/wellcomelibrary/player), developed by [Digirati](http://digirati.com/) for the Wellcome Library's digitisation programme alongside their [Digital Delivery System](http://www.ariadne.ac.uk/issue71/henshaw-kiley).
+The UV started life in 2012 as the [Wellcome Player](https://github.com/wellcomelibrary/player), developed by [Digirati](http://digirati.com/) for the Wellcome Library's digitisation programme alongside their Digital Delivery System.
 
-At that time, the Player used a [custom package format](http://player.digirati.co.uk/data-model.html) that supported OpenSeadragon DZI, mp3, mp4, and PDF assets. The Player was then generously [open sourced](http://blog.wellcomelibrary.org/2014/02/open-sourcing-the-library/) on Github by the Wellcome Library. 
+At that time, the Player used a custom package format that supported OpenSeadragon DZI, mp3, mp4, and PDF assets. The Player was then generously [open sourced](http://blog.wellcomelibrary.org/2014/02/open-sourcing-the-library/) on Github by the Wellcome Library. 
 
 ### IIIF
 Then along came [IIIF](http://iiif.io/). IIIF is a set of open standards for delivering high-quality, attributed digital objects online at scale, and a huge community in its own right.
