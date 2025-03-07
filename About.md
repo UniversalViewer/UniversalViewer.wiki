@@ -2,7 +2,7 @@
 
 The UV software can also play audio and video files, display 3D files, PDFs and more. You can try it for yourself at [universalviewer.io](https://universalviewer.io/). 
 
-You can see the Universal Viewer displaying different types of content from multiple institutions on the [examples site](http://universalviewer.io/examples/).
+You can see the Universal Viewer displaying different types of content from multiple institutions on the [examples site](http://universalviewer.dev/).
 
 A [community](https://groups.google.com/forum/#!forum/universalviewer) of testers, developers and institutional users has grown around the Universal Viewer. There is an [active Slack channel](https://docs.google.com/forms/d/e/1FAIpQLSeHLD0kng5aXvGFsNN_tJGsZMTnp08Hv2F6kdGsJRb6bT0NWw/viewform) and regular community calls. We're really excited to see what comes next! 
 
