@@ -1,6 +1,15 @@
 The Universal Viewer (UV) Steering Group is committed to making the UV accessible to people of all levels of ability. The following statement summarises where we currently are in relation to the World Wide Web Consortium’s Web Content Accessibility Guidelines (WCAG) 2.1, and outlines where we’d like to get to.
 
-## Using this web application
+## Updated in 2025
+Following a [community sprint focused on accessibility issues](https://blogs.bl.uk/digital-scholarship/2024/11/working-together-the-community-sprint-experience-.html), [recent](https://blogs.bl.uk/digital-scholarship/2025/01/universal-viewer-v410-is-here.html) accessibility improvements include:
+
+* easier navigation for keyboard-only users.
+* better support for assistive technologies such as screen readers.
+* improved contrast and visibility of page elements.
+
+Further details are available in the [release notes](https://github.com/UniversalViewer/universalviewer/releases/tag/v4.1.0).
+
+## Using this web application: our 2020 Accessibility Statement
 
 This web application is run by the Universal Viewer steering group. We want as many people as possible to be able to use this website. For example, that means you should be able to:
 
