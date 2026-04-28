@@ -13,7 +13,7 @@ Membership is currently restricted to those representatives of institutions cont
 * Sara Weale ([National Library of Wales](https://www.llyfrgell.cymru/))
 * Jonathan Phillips ([National Library of Wales](https://www.llyfrgell.cymru/))
 * Ed Silverton ([Mnemoscene](http://mnemoscene.io/))
-* Tom Crane ([Digirati](https://digirati.com/))
+* Paul Mollahan ([Digirati](https://digirati.com/))
 * Demian Katz ([Falvey Library, Villanova University](https://library.villanova.edu/))
 * Erin Burnand ([The British Library](https://www.bl.uk/)) -** CHAIR**
 * James Misson ([The British Library](https://www.bl.uk/))
@@ -23,8 +23,6 @@ Membership is currently restricted to those representatives of institutions cont
 * Joshua Gomez ([UCLA](https://www.ucla.edu/))
 * Dawn Childress ([UCLA](https://www.ucla.edu/))
 * Trey Pendragon ([Firestone Library, Princeton University](https://library.princeton.edu/firestone/))
-* Danny LePage ([British Online Archives](https://britishonlinearchives.com/))
-* Kim Botticelli ([British Online Archives](https://britishonlinearchives.com/))
 * ([TIND](https://www.tind.io/))
 
 ## 2. Responsibilities
