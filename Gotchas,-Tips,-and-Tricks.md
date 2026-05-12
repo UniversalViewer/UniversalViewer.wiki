@@ -39,3 +39,7 @@ For cache invalidation outside of the Rail's asset pipeline, you can symlink a c
 ### Your log-in attempt did not appear to be successful. Please try again
 
 If you're seeing this error message, you need to ensure that the server hosting your manifest has the correct CORS settings. It cannot use a wildcard (`*`) in the `Access-Control-Allow-Origin` CORS header - it must include the domain that is making the request. So if https://universalviewer.io is accessing https://myiiifmanifests.com, https://myiiifmanifests.com must include `https://universalviewer.io` in its `Access-Control-Allow-Origin` CORS response header.
+
+### Cannot Run Tests
+
+If you run into errors running the test suite this is sometimes caused by the port needed for tests is busy with another process.  To resolve run `ps aux | grep 4444` and then desist any process running on port 4444 so that it is free to run the tests.
