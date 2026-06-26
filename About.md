@@ -4,9 +4,11 @@ The UV software can also play audio and video files, display 3D files, PDFs and 
 
 You can see the Universal Viewer displaying different types of content from multiple institutions on the [examples site](http://universalviewer.dev/).
 
-A [community](https://groups.google.com/forum/#!forum/universalviewer) of testers, developers and institutional users has grown around the Universal Viewer. There is an [active Slack channel](https://docs.google.com/forms/d/e/1FAIpQLSeHLD0kng5aXvGFsNN_tJGsZMTnp08Hv2F6kdGsJRb6bT0NWw/viewform) and regular community calls. We're really excited to see what comes next! 
+A [community](https://groups.google.com/forum/#!forum/universalviewer) of testers, developers and institutional users has grown around the Universal Viewer. There is an [active Slack channel](https://docs.google.com/forms/d/e/1FAIpQLSeHLD0kng5aXvGFsNN_tJGsZMTnp08Hv2F6kdGsJRb6bT0NWw/viewform) and regular community calls. 
 
-Development of new features continues with increasing numbers of contributions from the Universal Viewer's user community. Head over to the [main Universal Viewer pages](https://github.com/UniversalViewer/universalviewer?tab=readme-ov-file#readme) or read this [blog post about a recent 'community sprint'](https://blogs.bl.uk/digital-scholarship/2024/11/working-together-the-community-sprint-experience-.html) to find out more.
+The community is releasing updates on a regular basis - check out our [latest release notes](https://github.com/UniversalViewer/universalviewer/releases)!
+
+Development of new features continues with increasing numbers of contributions from the Universal Viewer's user community. Head over to the [main Universal Viewer pages](https://github.com/UniversalViewer/universalviewer?tab=readme-ov-file#readme) or read this [blog post about a recent 'community sprint'](https://blogs-archive.bl.uk/digital-scholarship/2024/11/working-together-the-community-sprint-experience-.html) to find out more.
 
 ## Find out more
 Check out the [Universal Viewer documentation site](https://docs.universalviewer.io/index.html).
